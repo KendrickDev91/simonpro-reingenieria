@@ -1,0 +1,8 @@
+<?php 
+			00:03:54 ; 09-06-2012 ; 190.129.105.62 ; save_hitos_editado ; apromam ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=38::num_nivel=3::n3h_ni3_cod=1211::n3h_hit_cod=163::n3h_res=17,79::n3h_obs=No fueron realizadas mas supercies por retrazo de las lluvias::]
+		00:03:54 ; 09-06-2012 ; 190.129.105.62 ; save_hitos_editado ; apromam ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=38::num_nivel=3::n3h_ni3_cod=1211::n3h_hit_cod=163::n3h_res=17,79::n3h_obs=No fueron realizadas mas supercies por retrazo de las lluvias::]
+		00:03:55 ; 09-06-2012 ; 190.129.105.62 ; save_hitos_editado ; apromam ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=38::num_nivel=3::n3h_ni3_cod=1211::n3h_hit_cod=163::n3h_res=17,79::n3h_obs=No fueron realizadas mas supercies por retrazo de las lluvias::]
+		00:04:17 ; 09-06-2012 ; 190.129.105.62 ; save_hitos_editado ; apromam ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=38::num_nivel=3::n3h_ni3_cod=1211::n3h_hit_cod=163::n3h_res=17,79::n3h_obs=No fueron realizadas mas supercies por retrazo de las lluvias::]
+		00:04:17 ; 09-06-2012 ; 190.129.105.62 ; save_hitos_editado ; apromam ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=38::num_nivel=3::n3h_ni3_cod=1211::n3h_hit_cod=163::n3h_res=17,79::n3h_obs=No fueron realizadas mas supercies por retrazo de las lluvias::]
+		00:04:18 ; 09-06-2012 ; 190.129.105.62 ; save_hitos_editado ; apromam ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=38::num_nivel=3::n3h_ni3_cod=1211::n3h_hit_cod=163::n3h_res=17,79::n3h_obs=No fueron realizadas mas supercies por retrazo de las lluvias::]
+		

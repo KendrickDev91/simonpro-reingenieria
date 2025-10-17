@@ -1,0 +1,3 @@
+<?php 
+			20:00:08 ; 27-03-2012 ; 192.168.2.57 ; save_indicador_proyecto ; mflorido ;[ ERROR:PROYACT008 ] - No se pudo insertar el indicador.[Duplicate entry '1-55' for key 'ipr_ico_cod'][INSERT INTO indicadorproyecto(ipr_pro_cod,ipr_ico_cod,ipr_ni3_cod,ipr_pac_cod) VALUES(46,1,1533,55)]  ; DATOS[nombre_formulario=frm_indicadorproyecto::div_dialog=div_dialog::controlar_ipr_ico_cod=Indicador::nombre_c=ipr_cod::nombre_t=Vm0xd1IxbFdiRmhTYmtwT1ZtMW9WRll3WkRSV1JteHlXa2M1VjJKSGVIcFhhMk0xWVVaS2MxZHFSbHBOUjJoUVZrUkdZV1JIVWtWVWJIQlhWbXhzTTFkV1VrdFRNVmw0V2toT2FWSnRVbkJXYTFaYVpXeGtWMVZyWkZSTlJGWjZXVEJTWVdGSFZuRlJWR3M5::ipr_pro_cod=46::ipr_ico_cod=1::ipr_ni3_cod=1533::ipr_pac_cod=55::]
+		

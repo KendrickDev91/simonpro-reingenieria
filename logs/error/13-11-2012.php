@@ -1,0 +1,4 @@
+<?php 
+			01:39:12 ; 13-11-2012 ; 190.104.31.22 ; save_hitos_editado ; umagoruro ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=20::num_nivel=3::n3h_ni3_cod=813::n3h_hit_cod=67::n3h_res=::n3h_obs=Actividad concluida fueron 410 productores capacitados en el manejo y uso seguro de productos veterinarios y agroquímicos utilizados en la producción pecuaria. Asi mismo se ha fortalecido durante las asistencias tecnicas familiares.::]
+		01:39:35 ; 13-11-2012 ; 190.104.31.22 ; save_hitos_editado ; umagoruro ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=20::num_nivel=3::n3h_ni3_cod=813::n3h_hit_cod=67::n3h_res=::n3h_obs=Actividad concluida fueron 410 productores capacitados en el manejo y uso seguro de productos veterinarios y agroquímicos utilizados en la producción pecuaria. Asi mismo se ha fortalecido durante las asistencias tecnicas familiares.::]
+		

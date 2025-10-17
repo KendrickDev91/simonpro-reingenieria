@@ -1,0 +1,6 @@
+<?php 
+			18:23:26 ; 24-09-2012 ; 190.104.27.21 ; save_hitos_editado ; apafam ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1530::n3h_hit_cod=181::n3h_res=204.850,00::n3h_obs=La APAFAM cuenta con un capital de acopio de Bs.204.850,00 los cuales se realizo con el apoyo del directorio y la parte de gerencia del proyecto.::]
+		18:23:51 ; 24-09-2012 ; 190.104.27.21 ; save_hitos_editado ; apafam ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1530::n3h_hit_cod=181::n3h_res=204.850,00::n3h_obs=La APAFAM cuenta con un capital de acopio de Bs.204.850,00 los cuales se realizo con el apoyo del directorio y la parte de gerencia del proyecto.::]
+		19:48:34 ; 24-09-2012 ; 192.168.2.71 ; save_hitos_editado ; mflorido ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=34::num_nivel=3::n3h_ni3_cod=2015::n3h_hit_cod=209::n3h_met=1::n3h_res=::n3h_obs=::n3h_rec=::]
+		19:48:41 ; 24-09-2012 ; 192.168.2.71 ; save_hitos_editado ; mflorido ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=34::num_nivel=3::n3h_ni3_cod=2015::n3h_hit_cod=209::n3h_met=1::n3h_res=::n3h_obs=::n3h_rec=::]
+		

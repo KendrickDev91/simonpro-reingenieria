@@ -1,0 +1,3 @@
+<?php 
+			05:39:25 ; 27-09-2014 ; 190.11.64.57 ; save_columnas_GRAL ; aquiroga ;[ ERROR:GENERADORRERPORTES001 ] No se pudo insertar los datos introducidos[][INSERT INTO reporte_grupo(rgg_gru_cod,rgg_cre_cod) VALUES(4,26)]  ; DATOS[funcion_of_change=xajax_getGeneratorTableReport::nombre_formulario=frm_reportes_grupo::controlar_rgg_gru_cod=Grupo::controlar_rgg_cre_cod=Reporte::nombre_c=rgg_cod::nombre_t=Vm0xd1IxVXhUblJXYTJSWVYwZDRWMVl3WkRSV1ZsbDNZVVZPVjFadGVGbGFSVll3WVVaS2MyTkVRbHBOUjJoUVdWUkdZV1JIVWtWV2JGWnBVbTVDZVZkV1VrSmxSMDUwVTFod2FsSnNjRlJaYTFaYVpXeGFWbGRyV2xCV2EwcFRWVVpSZDFCUlBUMD0=::rgg_gru_cod=4::rgg_cre_cod=26::]
+		

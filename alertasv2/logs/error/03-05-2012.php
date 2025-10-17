@@ -1,0 +1,30 @@
+<?php 
+			12:54:26 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a sarmija@hotmail.com  ; 
+		12:54:27 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a carlos_torrico26@hotmail.com  ; 
+		12:54:28 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a m_cespedes_lopez@hotmail.com  ; 
+		12:54:32 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a galtuzarraghotmail.com  ; 
+		12:54:32 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		12:54:33 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		12:54:34 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a marrazola2005@yahoo.com  ; 
+		12:54:35 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a aayllonrodas@gmail.com  ; 
+		12:54:36 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		12:54:38 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a hery_reynoso@hotmail.com   ; 
+		12:54:39 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		12:54:40 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a edwinmariscal@hotmail.com  ; 
+		12:54:41 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		12:54:47 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		13:00:50 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a sarmija@hotmail.com  ; 
+		13:00:51 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a carlos_torrico26@hotmail.com  ; 
+		13:00:52 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a m_cespedes_lopez@hotmail.com  ; 
+		13:00:56 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a galtuzarraghotmail.com  ; 
+		13:00:57 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		13:00:58 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		13:00:59 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a marrazola2005@yahoo.com  ; 
+		13:01:00 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a aayllonrodas@gmail.com  ; 
+		13:01:01 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		13:01:02 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a hery_reynoso@hotmail.com   ; 
+		13:01:03 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		13:01:04 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a edwinmariscal@hotmail.com  ; 
+		13:01:05 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		13:01:11 ; 03-05-2012 ; 192.168.1.254 ; enviarMailNotificacion ; root ;[ ERROR::PROYECTO027 ] No se pudo enviar el correo a   ; 
+		

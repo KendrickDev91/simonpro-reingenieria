@@ -1,0 +1,4 @@
+<?php 
+			01:44:15 ; 30-03-2012 ; 190.11.69.116 ; save_hitos_editado ; aipecaine ;  DATOS[pro_cod=48::num_nivel=3::n3h_ni3_cod=1489::n3h_hit_cod=188::n3h_res=83::n3h_obs= En coordinacion con tecnicos de Fundes y Macknigth 83 productores han sido capacitados en practicas de manejo sustentable en el cultivo de mani organico, en el siguiente hito se completara lo que falta::]
+		02:05:42 ; 30-03-2012 ; 190.11.69.116 ; save_hitos_editado ; aipecaine ;  DATOS[pro_cod=48::num_nivel=3::n3h_ni3_cod=1489::n3h_hit_cod=188::n3h_res=91::n3h_obs= En coordinacion con tecnicos de Fundes y Macknigth 83 productores han sido capacitados en practicas de manejo sustentable en el cultivo de mani organico, en el siguiente hito se completara lo que falta::]
+		

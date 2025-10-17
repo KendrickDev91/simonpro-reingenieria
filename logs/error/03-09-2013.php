@@ -1,0 +1,3 @@
+<?php 
+			15:49:07 ; 03-09-2013 ; 192.168.2.61 ; save_beneficiario_proyecto_v2 ; mjose ;[ ERROR:BENEFICIARIOS013 ] No se pudo guardar al beneficiario(Nivel 1)[]  ; DATOS[pbe_pro_cod=35::pco_cod=1452::es_zona=0::ben_doc=5527090::ben_nom=Martín::con_dep_cod=5198::ben_app=Garcia::ben_apm=Duran::ben_sex=1::ben_bet_cod=1::ben_jfe=::pbe_pco_cod=1452::pbe_dem_cod=95::pbe_obs=::beh_pbe_cod=::pro_cod=35::fin_day_his=2::fin_month_his=6::fin_year_his=2011::beh_obs_ing=::ben_lat=0304492::ben_lon=8445312::ben_lat_utm=::ben_lon_utm=::ben_alt=::ben_fen=1970/7/1::]
+		

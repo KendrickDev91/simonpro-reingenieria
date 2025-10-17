@@ -1,0 +1,6 @@
+<?php 
+			14:50:24 ; 30-09-2013 ; 192.168.2.55 ; save_objetivo_gral ; mflorido ;[ ERROR:PROYHITO007 ] 
+- No se pudo guardar los datos.[Cannot add or update a child row: a foreign key constraint fails (`simonpro`.`nivel2`, CONSTRAINT `nivel2_fk1` FOREIGN KEY (`ni2_ni1_cod`) REFERENCES `nivel1` (`ni1_cod`))][INSERT INTO nivel2(ni2_pro_cod,ni2_obj,ni2_ind,ni2_obs,ni2_lba,ni2_uni_cod,ni2_pci_cod,ni2_ord) VALUES(157,"Resultados esperados","-","-",0,7,17,0)]  ; DATOS[titulo=NUEVO RESULTADO INTERMEDIO::num_nivel=2::pro_cod=157::ni2_pro_cod=157::ni2_obj=Resultados esperados::ni2_ind=-::ni2_obs=-::ni2_lba=0::ni2_uni_cod=7::ni2_pci_cod=17::ni2_ord=0::]
+		14:50:35 ; 30-09-2013 ; 192.168.2.55 ; save_objetivo_gral ; mflorido ;[ ERROR:PROYHITO007 ] 
+- No se pudo guardar los datos.[Cannot add or update a child row: a foreign key constraint fails (`simonpro`.`nivel2`, CONSTRAINT `nivel2_fk1` FOREIGN KEY (`ni2_ni1_cod`) REFERENCES `nivel1` (`ni1_cod`))][INSERT INTO nivel2(ni2_pro_cod,ni2_obj,ni2_ind,ni2_obs,ni2_lba,ni2_uni_cod,ni2_pci_cod,ni2_ord) VALUES(157,"Resultados esperados","-","-",0,7,17,0)]  ; DATOS[titulo=NUEVO RESULTADO INTERMEDIO::num_nivel=2::pro_cod=157::ni2_pro_cod=157::ni2_obj=Resultados esperados::ni2_ind=-::ni2_obs=-::ni2_lba=0::ni2_uni_cod=7::ni2_pci_cod=17::ni2_ord=0::]
+		

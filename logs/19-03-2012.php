@@ -1,0 +1,15 @@
+<?php 
+			13:14:36 ; 19-03-2012 ; 192.168.2.57 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1479::n3h_hit_cod=179::n3h_res=123::n3h_obs=::]
+		13:15:12 ; 19-03-2012 ; 192.168.2.57 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1479::n3h_hit_cod=179::n3h_res=123::n3h_obs=acabo de borrar::]
+		13:16:43 ; 19-03-2012 ; 192.168.2.57 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1479::n3h_hit_cod=179::n3h_res=65867587::n3h_obs=acabo de borrar::]
+		13:16:54 ; 19-03-2012 ; 192.168.2.57 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1479::n3h_hit_cod=179::n3h_res=1000000::n3h_obs=acabo de borrar kyfkhgfghfkgh::]
+		13:18:29 ; 19-03-2012 ; 192.168.2.57 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1479::n3h_hit_cod=179::n3h_res=1::n3h_obs=acabo ghfkgh::]
+		13:19:03 ; 19-03-2012 ; 192.168.2.57 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1479::n3h_hit_cod=179::n3h_res=0::n3h_obs=::]
+		13:19:14 ; 19-03-2012 ; 190.104.24.44 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1479::n3h_hit_cod=179::n3h_res=0::n3h_obs=::]
+		13:19:55 ; 19-03-2012 ; 190.104.24.44 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1481::n3h_hit_cod=179::n3h_res=0::n3h_obs=::]
+		13:24:49 ; 19-03-2012 ; 190.104.24.44 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1483::n3h_hit_cod=179::n3h_res=0::n3h_obs=::]
+		13:25:49 ; 19-03-2012 ; 190.104.24.44 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1521::n3h_hit_cod=179::n3h_res=0::n3h_obs=::]
+		13:27:23 ; 19-03-2012 ; 190.104.24.44 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1526::n3h_hit_cod=179::n3h_res=0::n3h_obs=::]
+		13:27:49 ; 19-03-2012 ; 190.104.24.44 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1527::n3h_hit_cod=179::n3h_res=0::n3h_obs=::]
+		13:29:14 ; 19-03-2012 ; 190.104.24.44 ; save_hitos_editado ; apafam ;  DATOS[pro_cod=45::num_nivel=3::n3h_ni3_cod=1530::n3h_hit_cod=179::n3h_res=0::n3h_obs=::]
+		

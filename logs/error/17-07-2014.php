@@ -1,0 +1,3 @@
+<?php 
+			21:36:35 ; 17-07-2014 ; 192.168.2.113 ; save_documento_proyecto ; lalvestegui ;[ ERROR:PROYECTO002 ] No se pudo crear una carpeta para guardar archivos  ; DATOS[pro_cod=195::fileUpload=::quality=high::wmode=opaque::allowScriptAccess=sameDomain::flashvars=uploadifyID=fileUpload&pagepath=/&script=lib/uploadify/uploadify.php&folder=documentos/195&width=120&height=30&wmode=opaque&method=POST&queueSizeLimit=1&simUploadLimit=1&sizeLimit=3670016&fileDataName=Filedata::movie=lib/uploadify/uploadify.swf::doc_ver=1::doc_sta=1::doc_cod=::doc_fil=::destino_file=proyecto::doc_nom=Presupuesto proyecto flores fase II::doc_des=Detalle del proyecto de Flores fase II por línea de gasto.::]
+		

@@ -1,0 +1,25 @@
+Eventos (actualizar en area comun)
+PR - ADM - 001 COMPRAS
+PR - ADM - 004. Evaluacion de proveedores (Revisar)
+PR - ADM - 005. Apertura y Cierre Administrativo de Proyectos
+PR - ADM - 006.Inducción del personal ver 2.doc(ACTUALIZAR PDF EN AREA COMUN)
+PR - ADM - 008 Evaluacion de desempeño Version 1.doc(ACTUALIZAR PDF EN AREA COMUN)
+PR - ADM - 009 Mantenimiento preventivo y correctivo de vehiculos version 1.doc
+PR - ADM - 010  Selección de proveedores  V 1.docx(COPIAR AREA COMUN Y ACTUALIZAR PDF)
+IT - ADM - 001  Mantenimiento de la infraestructura Version 1.doc
+PR - ADM - 002  Mantenimiento de equipos de soporte informatica  V3.doc
+PR - ADM - 003  Copias de seguridad v 2.doc
+PR - ADM - 007 desarrollo y validación de software ver 1.doc
+
+PR - S&E - 001  Estudio de linea base version 2.docx (actualizar pdf en area comun)
+PR - S&E - 002. Evaluacion de proceso(Actualizar pdf en area comun)
+PR - S&E - 003 Evaluacion  Final version 2.doc(Actualizar pdf en area comun)
+
+PR - EVE - 001  Organizacion y ejecución de eventos v4.doc
+
+PR - PRC - 001. Modalidad de acceso y adjudicacion - CP V3.doc ()
+PR - PRC - 002. Modalidad de acceso y adjudicion - ver3.doc(Atualizar pdf en area comun)
+PR - PRC - 003. Modalidad de acceso y adjudicacion - Ver 3.doc
+PR - PRC - 004. Modalidad de acceso y adjudicacion - Ver 3.doc
+PR - PRC - 005. Mod. contratación servicios Consultoria V3.docx
+

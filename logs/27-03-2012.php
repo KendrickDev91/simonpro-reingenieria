@@ -1,0 +1,10 @@
+<?php 
+			12:50:36 ; 27-03-2012 ; 192.168.2.60 ; aprobar_hito ; ffermin ; Coordinador aprobo el Hito:191 del proyecto:46 
+		12:52:47 ; 27-03-2012 ; 192.168.2.60 ; aprobar_hito ; ralem ; Gerente aprobo el Hito:191 del proyecto:46 
+		13:03:04 ; 27-03-2012 ; 192.168.2.55 ; aprobar_hito ; eguardia ; Director aprobo el Hito:191 del proyecto:46 
+		16:23:54 ; 27-03-2012 ; 192.168.2.95 ; [007/X]Nuevo pago transaccion ; vovidio ; Se guardo un pago satisfactorio DATOS[plp_cod=52::pro_cod=44::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=3::fip_day=27::fip_month=3::fip_year=2012::tra_mon=42280.92::tra_tca=6.96::tra_glosa=Pita 007/X Senacyt - Reembolso gastos por el mes de Febrero 2012                                                        ::tra_fec=2012/3/27::]
+		16:25:42 ; 27-03-2012 ; 192.168.2.95 ; [004/T]Nuevo pago transaccion ; vovidio ; Se guardo un pago satisfactorio DATOS[plp_cod=62::pro_cod=45::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=2::fip_day=27::fip_month=3::fip_year=2012::tra_mon=32749.19::tra_tca=6.96::tra_glosa=Pita 004/T APAFAM - Reembolso gastos por el mes de Febrero 2012                                                         ::tra_fec=2012/3/27::]
+		16:28:57 ; 27-03-2012 ; 192.168.2.95 ; [006/M]Nuevo pago transaccion ; vovidio ; Se guardo un pago satisfactorio DATOS[plp_cod=63::pro_cod=46::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=2::fip_day=27::fip_month=3::fip_year=2012::tra_mon=34349.06::tra_tca=6.96::tra_glosa=Pita 006/M Marcal Consultores - Reembolso gastos por el mes de Febrero 2012                                             ::tra_fec=2012/3/27::]
+		21:34:30 ; 27-03-2012 ; 192.168.2.57 ; aprobar_hito ; ffermin ; Coordinador aprobo el Hito:176 del proyecto:43 
+		22:34:32 ; 27-03-2012 ; 192.168.2.60 ; aprobar_hito ; ralem ; Gerente aprobo el Hito:176 del proyecto:43 
+		

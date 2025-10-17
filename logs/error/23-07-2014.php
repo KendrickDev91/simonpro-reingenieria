@@ -1,0 +1,3 @@
+<?php 
+			19:41:38 ; 23-07-2014 ; 192.168.2.73 ; save_documento_proyecto ; mflorido ;[ ERROR:PROYECTO002 ] No se pudo crear una carpeta para guardar archivos  ; DATOS[pro_cod=199::fileUpload=::quality=high::wmode=opaque::allowScriptAccess=sameDomain::flashvars=uploadifyID=fileUpload&pagepath=/simon/&script=lib/uploadify/uploadify.php&folder=documentos/199&width=120&height=30&wmode=opaque&method=POST&queueSizeLimit=1&simUploadLimit=1&sizeLimit=9961472&fileDataName=Filedata::doc_ver=1::doc_sta=1::doc_cod=::doc_fil=::destino_file=proyecto::doc_nom=prop::doc_des=prop::]
+		

@@ -1,0 +1,4 @@
+<?php 
+			14:06:52 ; 31-08-2012 ; 200.87.175.23 ; guardarActividadHitoBeneficiario ; cedes ;[ ERROR:BENEFICIARIOS017 ] No se pudo actualizar la actividad con valor [You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'pab_est=1 WHERE pab_cod=135122' at line 1][UPDATE proyectobeneficiario_actividad SET pab_val=,pab_est=1 WHERE pab_cod=135122]  ; 
+		14:06:52 ; 31-08-2012 ; 200.87.175.23 ; guardarActividadHitoBeneficiario ; cedes ;[ ERROR:BENEFICIARIOS017 ] No se pudo actualizar la actividad con valor [You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'pab_est=1 WHERE pab_cod=135123' at line 1][UPDATE proyectobeneficiario_actividad SET pab_val=,pab_est=1 WHERE pab_cod=135123]  ; 
+		

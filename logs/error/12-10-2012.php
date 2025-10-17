@@ -1,0 +1,8 @@
+<?php 
+			04:31:37 ; 12-10-2012 ; 190.129.19.38 ; save_hitos_editado ; fdtaaltiplano ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=27::num_nivel=3::n3h_ni3_cod=931::n3h_hit_cod=113::n3h_res=21,75::n3h_obs=En el trimestre son preparadas para la siembra de la segunda gestiòn agrìcola de la actividad del Proyecto ISA, un total de 36,75 hectàreas: 30,25 en fincas, 4 en Oko Vinto, 1,5 en Cooperativa Exaltación,  y 1 en Ventilla Caracollo.
+21,75 has, fueron sembradas en el trimestre: 8,75 ha con haba en fincas y parcelas demostrativas, y 13 hectáreas de quinua en las fincas de producción.::]
+		13:32:05 ; 12-10-2012 ; 190.129.19.38 ; save_hitos_editado ; fdtaaltiplano ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=27::num_nivel=3::n3h_ni3_cod=952::n3h_hit_cod=113::n3h_res=12,5 %::n3h_obs=Las condiciones agro climatológicas de la gestión 2011-2012 fueron adversas a la producción de quinua. 
+La quinua que se produjo siguiendo las recomendaciones técnicas del proyecto, reportaron un incremento en los rendimientos de un 12,5 % frente a los obtenidos en parcelas tradicionalmente cultivadas.::]
+		13:32:18 ; 12-10-2012 ; 190.129.19.38 ; save_hitos_editado ; fdtaaltiplano ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=27::num_nivel=3::n3h_ni3_cod=952::n3h_hit_cod=113::n3h_res=12.5 %::n3h_obs=Las condiciones agro climatológicas de la gestión 2011-2012 fueron adversas a la producción de quinua. 
+La quinua que se produjo siguiendo las recomendaciones técnicas del proyecto, reportaron un incremento en los rendimientos de un 12,5 % frente a los obtenidos en parcelas tradicionalmente cultivadas.::]
+		

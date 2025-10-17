@@ -1,0 +1,3 @@
+<?php 
+			15:22:28 ; 21-10-2012 ; 190.129.5.72 ; save_hitos_editado ; fdtaaltiplano ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=27::num_nivel=3::n3h_ni3_cod=1136::n3h_hit_cod=113::n3h_res=4,75::n3h_obs=4,75 ha incrementadas con la preparación de suelos con con barbecho y rastrado para la siembra de 3 hectáreas nuevas para haba y tarwi rn Oko Vinto, 0,5 ha de haba y tarwi en Cooperativa Exaltaciónen, y 0,25 hecàreas en finca Villa Vinto para siembra de cañahua.::]
+		

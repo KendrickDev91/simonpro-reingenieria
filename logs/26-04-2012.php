@@ -1,0 +1,6 @@
+<?php 
+			14:32:54 ; 26-04-2012 ; 192.168.2.120 ; [018/D-01]Nuevo pago transaccion ; mquiton ; Se guardo un pago satisfactorio DATOS[plp_cod=67::pro_cod=34::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=1::fip_day=29::fip_month=3::fip_year=2012::tra_mon=126284.96::tra_tca=6.96::tra_glosa=Primer pago (anticipo) Proyecto 018/D-1 Villa Florida CE de fecha 28/03/12::tra_fec=2012/3/29::]
+		14:36:19 ; 26-04-2012 ; 192.168.2.120 ; [018/D-01]guardado de aporte ; mquiton ; Se guardo un aporte satisfactorio DATOS[pap_cod=93::pro_cod=34::tra_cat=0::tra_col=0::tra_fon=Aporte::tra_tip=1::tra_num=1::fip_day=27::fip_month=3::fip_year=2012::tra_mon=58726.5::tra_tca=6.96::tra_glosa=Primer pago aporte de contraparte Proyecto  018/D-1 Villa Florida::tra_fec=2012/3/27::]
+		19:05:59 ; 26-04-2012 ; 192.168.2.104 ; aprobar_hito ; pmeruvia ; Coordinador aprobo el Hito:202 del proyecto:36 
+		22:53:28 ; 26-04-2012 ; 192.168.2.104 ; aprobar_hito ; pmeruvia ; Coordinador aprobo el Hito:198 del proyecto:37 
+		

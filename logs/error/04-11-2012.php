@@ -1,0 +1,4 @@
+<?php 
+			19:06:46 ; 04-11-2012 ; 200.58.91.238 ; save_hitos_editado ; jsejas ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=52::num_nivel=3::n3h_ni3_cod=1736::n3h_hit_cod=226::n3h_res=0,8::n3h_obs=Se ha acopiado hasta fines de noviembre camote y limón::]
+		20:11:23 ; 04-11-2012 ; 200.58.91.238 ; save_hitos_editado ; jsejas ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=52::num_nivel=3::n3h_ni3_cod=1818::n3h_hit_cod=225::n3h_res=::n3h_obs=Ya se tiene los insumos e información obtenidas en los talleres solo faltaría la sistematización y los dos talleres adicionales para documentar::]
+		

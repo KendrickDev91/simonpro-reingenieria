@@ -1,0 +1,5 @@
+<?php 
+			10:14:16 ; 04-10-2012 ; 190.107.44.167 ; save_hitos_editado ; jsejas ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=52::num_nivel=3::n3h_ni3_cod=1736::n3h_hit_cod=225::n3h_res=0,542::n3h_obs=Se sigue acumulando el acopio::]
+		22:37:12 ; 04-10-2012 ; 190.104.30.25 ; save_hitos_editado ; umagmizque ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=21::num_nivel=3::n3h_ni3_cod=861::n3h_hit_cod=76::n3h_res=14,5::n3h_obs=5,75 has de alfalfa sembradas con la semilla entregada por el proyecto, las restantes 8,75 has. corresponde a: alfalfa, avena y maíz como contraparte.::]
+		22:40:31 ; 04-10-2012 ; 190.104.30.25 ; save_hitos_editado ; umagmizque ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=21::num_nivel=3::n3h_ni3_cod=863::n3h_hit_cod=76::n3h_res=14,5::n3h_obs=5,75 has con alfalfa y el resto como contraparte.::]
+		

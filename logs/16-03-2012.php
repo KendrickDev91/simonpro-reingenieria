@@ -1,0 +1,4 @@
+<?php 
+			11:46:42 ; 16-03-2012 ; 192.168.2.95 ; [003/P]Nuevo pago transaccion ; vovidio ; Se guardo un pago satisfactorio DATOS[plp_cod=56::pro_cod=33::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=4::fip_day=15::fip_month=3::fip_year=2012::tra_mon=68091.77::tra_tca=6.96::tra_glosa=Pita 003/P Unec - Reembolso gastos por el mes de Febrero 2012                                                           ::tra_fec=2012/3/15::]
+		15:44:45 ; 16-03-2012 ; 192.168.2.95 ; [007/V]Nuevo pago transaccion ; vovidio ; Se guardo un pago satisfactorio DATOS[plp_cod=61::pro_cod=38::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=4::fip_day=16::fip_month=3::fip_year=2012::tra_mon=29935.44::tra_tca=6.96::tra_glosa=Pita 007/V Apromam - Reembolso gastos por el mes de Febrero 2012                                                        ::tra_fec=2012/3/16::]
+		

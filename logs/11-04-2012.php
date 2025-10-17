@@ -1,0 +1,11 @@
+<?php 
+			15:18:06 ; 11-04-2012 ; 192.168.2.113 ; [2TOR042G]Nuevo pago transaccion ; aazero ; Se guardo un pago satisfactorio DATOS[plp_cod=66::pro_cod=50::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=1::fip_day=7::fip_month=3::fip_year=2012::tra_mon=51346.25::tra_tca=6.96::tra_glosa=De acuerdo a entrega de documentacion::tra_fec=2012/3/7::]
+		18:37:12 ; 11-04-2012 ; 192.168.2.95 ; [019/E]Nuevo pago transaccion ; vovidio ; Se guardo un pago satisfactorio DATOS[plp_cod=58::pro_cod=42::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=3::fip_day=11::fip_month=4::fip_year=2012::tra_mon=58724.19::tra_tca=6.96::tra_glosa=Pita 019/E Cedes - Reembolso gastos por el mes de Marzo 2012                                                            ::tra_fec=2012/4/11::]
+		18:40:11 ; 11-04-2012 ; 192.168.2.95 ; [007/V]Nuevo pago transaccion ; vovidio ; Se guardo un pago satisfactorio DATOS[plp_cod=61::pro_cod=38::tra_cat=0::tra_col=0::tra_fon=Pago::tra_tip=2::tra_num=5::fip_day=11::fip_month=4::fip_year=2012::tra_mon=29563.52::tra_tca=6.96::tra_glosa=Pita 007/V APROMAM - Reembolso gastos por el mes de Marzo 2012                                                          ::tra_fec=2012/4/11::]
+		21:38:15 ; 11-04-2012 ; 200.58.88.70 ; save_hitos_editado ; mcosioofer ;  DATOS[pro_cod=31::num_nivel=3::n3h_ni3_cod=1099::n3h_hit_cod=142::n3h_res=1::n3h_obs=Se ha firmado un nuevo contrato de mantenimiento de  caminos  con la gobernacion de Potosi en el tramo La Viña Torotoro::]
+		21:40:16 ; 11-04-2012 ; 200.58.88.70 ; save_hitos_editado ; mcosioofer ;  DATOS[pro_cod=31::num_nivel=3::n3h_ni3_cod=1093::n3h_hit_cod=142::n3h_res=1::n3h_obs=::]
+		21:46:51 ; 11-04-2012 ; 200.58.88.70 ; save_hitos_editado ; mcosioofer ;  DATOS[pro_cod=31::num_nivel=3::n3h_ni3_cod=1094::n3h_hit_cod=142::n3h_res=2::n3h_obs=::]
+		21:47:29 ; 11-04-2012 ; 200.58.88.70 ; save_hitos_editado ; mcosioofer ;  DATOS[pro_cod=31::num_nivel=3::n3h_ni3_cod=1095::n3h_hit_cod=142::n3h_res=0.5::n3h_obs=::]
+		21:48:31 ; 11-04-2012 ; 200.58.88.70 ; save_hitos_editado ; mcosioofer ;  DATOS[pro_cod=31::num_nivel=3::n3h_ni3_cod=1097::n3h_hit_cod=142::n3h_res=0.5::n3h_obs=Arreglo de huecos con enmienda de piedra::]
+		21:52:49 ; 11-04-2012 ; 190.107.63.148 ; save_hitos_editado ; mcosioofer ;  DATOS[pro_cod=31::num_nivel=3::n3h_ni3_cod=1096::n3h_hit_cod=142::n3h_res=20::n3h_obs=::]
+		

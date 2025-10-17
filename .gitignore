@@ -1,0 +1,9 @@
+# Ignorar carpetas de librerías y dependencias
+/vendor/
+/node_modules/
+# Ignorar archivos grandes y de sistema
+*.zip
+*.rar
+*.bak
+/uploads/
+.DS_Store

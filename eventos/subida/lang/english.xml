@@ -1,0 +1,5077 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<ew-language date="2011/9/26" version="7.0.1" id="en" name="English" desc="English" author="e.World Technology Ltd.">
+	<global>
+		<phrase id="actiondeleted" value="Deleted"/>
+		<phrase id="actioninserted" value="Inserted"/>
+		<phrase id="actioninsertedgridadd" value="Inserted (Grid-Add)"/>
+		<phrase id="actionupdated" value="Updated"/>
+		<phrase id="actionupdatedgridedit" value="Updated (Grid-Edit)"/>
+		<phrase id="actionupdatedmultiupdate" value="Updated (Multi-Update)"/>
+		<phrase id="activateaccount" value="Your account is activated"/>
+		<phrase id="activatefailed" value="Activation failed"/>
+		<phrase id="add" value="Add to"/>
+		<phrase id="addbtn" value=""/>
+		<phrase id="addlink" value=""/>
+		<phrase id="addsuccess" value="Add succeeded"/>
+		<phrase id="advancedsearch" value="Advanced Search"/>
+		<phrase id="allrecords" value="All"/>
+		<phrase id="allword" value="All words"/>
+		<phrase id="alwaysask" value="Always ask for my user name and password"/>
+		<phrase id="anyword" value="Any word"/>
+		<phrase id="audittrailautologin" value="autologin"/>
+		<phrase id="audittrailfailedattempt" value="failed attempt: %n"/>
+		<phrase id="audittrailuserloggedin" value="user already logged in"/>
+		<phrase id="audittrailpasswordexpired" value="password expired"/>
+		<phrase id="audittraillogin" value="login"/>
+		<phrase id="audittraillogout" value="logout"/>
+		<phrase id="autologin" value="Auto login until I logout explicitly"/>
+		<phrase id="average" value="Average"/>
+		<phrase id="backtolist" value="Back to List"/>
+		<phrase id="backtologin" value="Back to login page"/>
+		<phrase id="backtomasterpage" value="Back to master page"/>
+		<phrase id="batchdeletebegin" value="*** Batch delete begin ***"/>
+		<phrase id="batchdeleterollback" value="*** Batch delete rollback ***"/>
+		<phrase id="batchdeletesuccess" value="*** Batch delete successful ***"/>
+		<phrase id="batchinsertbegin" value="*** Batch insert begin ***"/>
+		<phrase id="batchinsertrollback" value="*** Batch insert rollback ***"/>
+		<phrase id="batchinsertsuccess" value="*** Batch insert successful ***"/>
+		<phrase id="batchupdatebegin" value="*** Batch update begin ***"/>
+		<phrase id="batchupdaterollback" value="*** Batch update rollback ***"/>
+		<phrase id="batchupdatesuccess" value="*** Batch update successful ***"/>
+		<phrase id="cancelbtn" value="Cancel"/>
+		<phrase id="cancellink" value="Cancel"/>
+		<phrase id="changepwd" value="Change Password"/>
+		<phrase id="changepwdpage" value="Change Password Page"/>
+		<phrase id="changepwdbtn" value="Change Password"/>
+		<phrase id="confirm" value="Confirm"/>
+		<phrase id="confirmbtn" value="Confirm"/>
+		<phrase id="confirmpassword" value="Confirm Password"/>
+		<phrase id="conflictcancellink" value="Cancel"/>
+		<phrase id="copylink" value="Copy"/>
+		<phrase id="count" value="Count"/>
+		<phrase id="customview" value="CUSTOM VIEW"/>
+		<phrase id="delete" value="Delete From"/>
+		<phrase id="deletebtn" value="Confirm Delete"/>
+		<phrase id="deletecancelled" value="Delete cancelled"/>
+		<phrase id="deleteconfirmmsg" value="Do you want to delete this record?" client="1"/>
+		<phrase id="deletelink" value="Delete"/>
+		<phrase id="deletemulticonfirmmsg" value="Do you want to delete the selected records?" client="1"/>
+		<phrase id="deleteselectedlink" value="Delete Selected Records"/>
+		<phrase id="deletesuccess" value="Delete succeeded"/>
+		<phrase id="detaillink" value=""/>
+		<phrase id="detailcount" value="(%c)"/>
+		<phrase id="dupindex" value="Duplicate value '%v' for unique index '%f'"/>
+		<phrase id="dupkey" value="Duplicate primary key: '%f'"/>
+		<phrase id="edit" value="Edit"/>
+		<phrase id="editbtn" value="Edit"/>
+		<phrase id="editlink" value="Edit"/>
+		<phrase id="enternewpassword" value="Please enter new password" client="1"/>
+		<phrase id="enteroldpassword" value="Please enter old password" client="1"/>
+		<phrase id="enterpassword" value="Please enter password" client="1"/>
+		<phrase id="enterpwd" value="Please enter password" client="1"/>
+		<phrase id="enterrequiredfield" value="Please enter required field" client="1"/>
+		<phrase id="entersearchcriteria" value="Please enter search criteria"/>
+		<phrase id="enterusername" value="Please enter username" client="1"/>
+		<phrase id="entervalidatecode" value="Please enter the validation code shown" client="1"/>
+		<phrase id="entersenderemail" value="Please enter sender email" client="1"/>
+		<phrase id="enterpropersenderemail" value="Exceed maximum sender email count or email address incorrect" client="1"/>
+		<phrase id="enterrecipientemail" value="Please enter recipient email" client="1"/>
+		<phrase id="enterproperrecipientemail" value="Exceed maximum recipient email count or email address incorrect" client="1"/>
+		<phrase id="enterproperccemail" value="Exceed maximum cc email count or email address incorrect" client="1"/>
+		<phrase id="enterproperbccemail" value="Exceed maximum bcc email count or email address incorrect" client="1"/>
+		<phrase id="entersubject" value="Please enter subject" client="1"/>
+		<phrase id="emailformsender" value="From"/>
+		<phrase id="emailformrecipient" value="To"/>
+		<phrase id="emailformcc" value="Cc"/>
+		<phrase id="emailformbcc" value="Bcc"/>
+		<phrase id="emailformsubject" value="Subject"/>
+		<phrase id="emailformmessage" value="Message"/>
+		<phrase id="emailformcontenttype" value="Send as"/>
+		<phrase id="emailformcontenttypeurl" value="URL"/>
+		<phrase id="emailformcontenttypehtml" value="HTML"/>
+		<phrase id="enteruid" value="Please enter user ID" client="1"/>
+		<phrase id="entervalidemail" value="Please enter valid Email Address!" client="1"/>
+		<phrase id="exactphrase" value="Exact phrase"/>
+		<phrase id="exceedmaxretry" value="Exceed maximum login retry count. Account is locked. Please try again in %t minutes"/>
+		<phrase id="exceedmaxemailexport" value="Exceed maximum export email count. Please try again later"/>
+		<phrase id="exporttocsv" value="Export to CSV"/>
+		<phrase id="exporttoemail" value="Email" client="1"/>
+		<phrase id="exporttoexcel" value="Export to Excel"/>
+		<phrase id="exporttohtml" value="Export to HTML"/>
+		<phrase id="exporttoword" value="Export to Word"/>
+		<phrase id="exporttoxml" value="Export to XML"/>
+		<phrase id="failedtosendmail" value="Failed to send mail. "/>
+		<phrase id="fieldname" value="Field Name"/>
+		<phrase id="fieldrequiredindicator" value="&lt;span class=&quot;ewRequired&quot;&gt;&amp;nbsp;*&lt;/span&gt;"/>
+		<phrase id="overwritebtn" value="Overwrite"/>
+		<phrase id="overwritelink" value="Overwrite"/>
+		<phrase id="forgotpwd" value="Forgot Password"/>
+		<phrase id="goback" value="Go Back"/>
+		<phrase id="gridaddlink" value="Grid Add"/>
+		<phrase id="gridcancellink" value="Cancel"/>
+		<phrase id="grideditlink" value="Grid Edit"/>
+		<phrase id="gridinsertlink" value="Insert"/>
+		<phrase id="gridsavelink" value="Save"/>
+		<phrase id="hidehighlight" value="Hide highlight" client="1"/>
+		<phrase id="incorrectcreditcard" value="Incorrect credit card number"/>
+		<phrase id="incorrectdateymd" value="Incorrect date, format = yyyy%smm%sdd"/>
+		<phrase id="incorrectdatemdy" value="Incorrect date, format = mm%sdd%syyyy"/>
+		<phrase id="incorrectdatedmy" value="Incorrect date, format = dd%smm%syyyy"/>
+		<phrase id="incorrectemail" value="Incorrect email" client="1"/>
+		<phrase id="incorrectfield" value="Incorrect field" client="1"/>
+		<phrase id="incorrectfloat" value="Incorrect floating point number" client="1"/>
+		<phrase id="incorrectguid" value="Incorrect GUID" client="1"/>
+		<phrase id="incorrectinteger" value="Incorrect integer" client="1"/>
+		<phrase id="incorrectphone" value="Incorrect phone number" client="1"/>
+		<phrase id="incorrectregexp" value="Regular expression not matched" client="1"/>
+		<phrase id="incorrectrange" value="Number must be between %1 and %2" client="1"/>
+		<phrase id="incorrectssn" value="Incorrect social security number" client="1"/>
+		<phrase id="incorrecttime" value="Incorrect time (hh:mm:ss)" client="1"/>
+		<phrase id="incorrectzip" value="Incorrect ZIP code" client="1"/>
+		<phrase id="inlineaddlink" value="Inline Add"/>
+		<phrase id="inlinecopylink" value="Inline Copy"/>
+		<phrase id="inlineeditlink" value="Inline Edit"/>
+		<phrase id="insertcancelled" value="Insert cancelled"/>
+		<phrase id="insertfailed" value="Insert failed"/>
+		<phrase id="insertlink" value="Insert"/>
+		<phrase id="insertsuccess" value="Insert succeeded"/>
+		<phrase id="invalidemail" value="Invalid Email"/>
+		<phrase id="invalidfield" value="Invalid Field"/>
+		<phrase id="invalidkeyvalue" value="Invalid key value"/>
+		<phrase id="invalidrecord" value="Invalid Record! Key is null" client="1"/>
+		<phrase id="invalidparameter" value="Invalid Parameter"/>
+		<phrase id="invalidpassword" value="Invalid Password"/>
+		<phrase id="invaliduidpwd" value="Incorrect user ID or password"/>
+		<phrase id="keep" value="Keep"/>
+		<phrase id="language" value="Language"/>
+		<phrase id="loading" value="Loading..." client="1"/>
+		<phrase id="login" value="Login"/>
+		<phrase id="logincancelled" value="Login cancelled"/>
+		<phrase id="loginpage" value="Login Page"/>
+		<phrase id="logout" value="Logout"/>
+		<phrase id="masterrecord" value="Master Record: "/>
+		<phrase id="maxfilesize" value="Max. file size (%s bytes) exceeded."/>
+		<phrase id="mismatchpassword" value="Mismatch Password" client="1"/>
+		<phrase id="missinglookuptablename" value="Missing lookup table name"/>
+		<phrase id="missingdisplayfieldname" value="Missing display field name"/>
+		<phrase id="missingdisplayfieldvalue" value="Missing display field value"/>
+		<phrase id="missinguserlevelid" value="Missing User Level ID"/>
+		<phrase id="missinguserlevelname" value="Missing User Level name"/>
+		<phrase id="new" value="New"/>
+		<phrase id="newpassword" value="New Password"/>
+		<phrase id="newvalue" value="New Value"/>
+		<phrase id="next" value="Next"/>
+		<phrase id="noaddrecord" value="No records to be added" client="1"/>
+		<phrase id="nofieldselected" value="No field selected for update" client="1"/>
+		<phrase id="nopermission" value="You do not have the right permission to view the page"/>
+		<phrase id="norecord" value="No records found"/>
+		<phrase id="norecordforkey" value="No record found for key = "/>
+		<phrase id="norecordselected" value="No records selected" client="1"/>
+		<phrase id="notablegenerated" value="No tables generated"/>
+		<phrase id="of" value="of"/>
+		<phrase id="old" value="Old"/>
+		<phrase id="oldpassword" value="Old Password"/>
+		<phrase id="optionalreadyexist" value="Option already exists"/>
+		<phrase id="page" value="Page"/>
+		<phrase id="pagerfirst" value="First"/>
+		<phrase id="pagerlast" value="Last"/>
+		<phrase id="pagernext" value="Next"/>
+		<phrase id="pagerprevious" value="Previous"/>
+		<phrase id="password" value="Password"/>
+		<phrase id="passwordrequest" value="Password Request"/>
+		<phrase id="passwordchanged" value="Password Changed"/>
+		<phrase id="passwordexpired" value="Password Expired. Please change password."/>
+		<phrase id="permission" value="Permission"/>
+		<phrase id="permissionaddcopy" value="Add/Copy"/>
+		<phrase id="permissiondelete" value="Delete"/>
+		<phrase id="permissionedit" value="Edit"/>
+		<phrase id="permissionlistsearchview" value="List/Search/View"/>
+		<phrase id="permissionlist" value="List"/>
+		<phrase id="permissionsearch" value="Search"/>
+		<phrase id="permissionview" value="View"/>
+		<phrase id="phpuploaderr1" value="The uploaded file exceeds the upload_max_filesize directive in php.ini."/>
+		<phrase id="phpuploaderr2" value="The uploaded file exceeds the MAX_FILE_SIZE directive that was specified in the HTML form."/>
+		<phrase id="phpuploaderr3" value="The uploaded file was only partially uploaded."/>
+		<phrase id="phpuploaderr4" value="No file was uploaded."/>
+		<phrase id="phpuploaderr6" value="Missing a temporary folder."/>
+		<phrase id="phpuploaderr7" value="Failed to write file to disk."/>
+		<phrase id="phpuploaderr8" value="File upload stopped by extension."/>
+		<phrase id="pickdate" value="Pick a date"/>
+		<phrase id="pleaseselect" value="Please Select"/>
+		<phrase id="primarykeyunspecified" value="Primary key unspecified"/>
+		<phrase id="printerfriendly" value="Printer Friendly"/>
+		<phrase id="prev" value="Prev"/>
+		<phrase id="pwdemailsent" value="Password sent to your email"/>
+		<phrase id="quicksearch" value="Quick Search"/>
+		<phrase id="quicksearchbtn" value="Search (*)"/>
+		<phrase id="record" value="Records"/>
+		<phrase id="recordchangedbyotheruser" value="Data has been changed by other user. Click [Reload] to retrieve the changed data (your data in the form will be overwritten) or click [Overwrite] to overwrite the changed data."/>
+		<phrase id="recorddeleted" value="record(s) deleted"/>
+		<phrase id="recordinserted" value="record(s) inserted"/>
+		<phrase id="recordupdated" value="record(s) updated"/>
+		<phrase id="recordsperpage" value="Page Size"/>
+		<phrase id="register" value="Register"/>
+		<phrase id="registerbtn" value="Register"/>
+		<phrase id="registersuccess" value="Registration succeeded"/>
+		<phrase id="registersuccessactivate" value="Registration succeeded. An email has been sent to your email address, please click the link in the email to activate your account."/>
+		<phrase id="registerpage" value="Registration Page"/>
+		<phrase id="reloadbtn" value="Reload"/>
+		<phrase id="reloadlink" value="Reload"/>
+		<phrase id="rememberme" value="Remember me"/>
+		<phrase id="remove" value="Remove"/>
+		<phrase id="replace" value="Replace"/>
+		<phrase id="report" value="Report"/>
+		<phrase id="requestpwdpage" value="Request Password Page"/>
+		<phrase id="reset" value="Reset"/>
+		<phrase id="resetsearch" value="Reset search criteria"/>
+		<phrase id="rptavg" value="Average"/>
+		<phrase id="rptdtlrec" value="Detail Records"/>
+		<phrase id="rptgrandtotal" value="Grand Total"/>
+		<phrase id="rptmax" value="Maximum"/>
+		<phrase id="rptmin" value="Minimum"/>
+		<phrase id="rptsum" value="Sum"/>
+		<phrase id="rptsumhead" value="Summary for"/>
+		<phrase id="saveusername" value="Save my user name"/>
+		<phrase id="search" value="Search"/>
+		<phrase id="sendemailbtn" value="Send"/>
+		<phrase id="sendemailsuccess" value="Email sent successfully" client="1"/>
+		<phrase id="sendpwd" value="Send Password"/>
+		<phrase id="showall" value="Show all"/>
+		<phrase id="showhighlight" value="Show highlight" client="1"/>
+		<phrase id="srchlegend" value="&amp;nbsp;(*)"/>
+		<phrase id="table" value="TABLE"/>
+		<phrase id="tbltypetable" value="Table: "/>
+		<phrase id="tbltypeview" value="View: "/>
+		<phrase id="tbltypecustomview" value="Custom View: "/>
+		<phrase id="tbltypereport" value="Report: "/>
+		<phrase id="to" value="to"/>
+		<phrase id="total" value="Total"/>
+		<phrase id="unauthorizeduserid" value="The current user (%c) is not authorized to assign the user ID (%u)."/>
+		<phrase id="unauthorizedparentuserid" value="The current user (%c) is not authorized to assign the parent user ID (%p)."/>
+		<phrase id="unauthorizedmasteruserid" value="The current user (%c) is not authorized to insert the record. Master filter: %f"/>
+		<phrase id="unmatchedvalue" value="&lt;img src=&quot;images/alert-small.gif&quot; alt=&quot;Value does not exist&quot; width=&quot;16&quot; height=&quot;16&quot; border=&quot;0&quot;&gt;"/>
+		<phrase id="update" value="Update"/>
+		<phrase id="updatebtn" value="Update"/>
+		<phrase id="updatecancelled" value="Update cancelled"/>
+		<phrase id="updatefailed" value="Update failed"/>
+		<phrase id="updatelink" value="Update"/>
+		<phrase id="updateselectedlink" value="Update Selected Records"/>
+		<phrase id="updatesuccess" value="Update succeeded"/>
+		<phrase id="updatevalue" value="Update"/>
+		<phrase id="useremail" value="User Email"/>
+		<phrase id="userexists" value="User already exists"/>
+		<phrase id="userlevel" value="User Level: "/>
+		<phrase id="userleveladministratorname" value="User level name for user level -1 must be 'Administrator'" client="1"/>
+		<phrase id="userlevelpermission" value="User Level Permissions"/>
+		<phrase id="userlevelidinteger" value="User Level ID must be integer" client="1"/>
+		<phrase id="userleveldefaultname" value="User level name for user level 0 must be 'Default'" client="1"/>
+		<phrase id="userlevelidincorrect" value="User defined User Level ID must be larger than 0" client="1"/>
+		<phrase id="userlevelnameincorrect" value="User defined User Level name cannot be 'Administrator' or 'Default'" client="1"/>
+		<phrase id="userloggedin" value="User '%u' already logged in!"/>
+		<phrase id="username" value="User Name"/>
+		<phrase id="userprofilecorrupted" value="User profile is corrupted. Please logout and login again"/>
+		<phrase id="view" value="View"/>
+		<phrase id="viewlink" value="View"/>
+		<phrase id="viewpageaddlink" value="Add"/>
+		<phrase id="viewpagecopylink" value="Copy"/>
+		<phrase id="viewpagedeletelink" value="Delete"/>
+		<phrase id="viewpagedetaillink" value=""/>
+		<phrase id="viewpageeditlink" value="Edit"/>
+		<phrase id="wrongfiletype" value="File type is not allowed." client="1"/>
+		<phrase id="tableorview" value="Tables/Views"/>
+		<phrase id="=" value="="/>
+		<phrase id="&lt;&gt;" value="&lt;&gt;"/>
+		<phrase id="&lt;" value="&lt;"/>
+		<phrase id="&lt;=" value="&lt;="/>
+		<phrase id="&gt;" value="&gt;"/>
+		<phrase id="&gt;=" value="&gt;="/>
+		<phrase id="like" value="contains"/>
+		<phrase id="not like" value="not contains"/>
+		<phrase id="starts with" value="starts with"/>
+		<phrase id="between" value="between"/>
+		<phrase id="and" value="and"/>
+		<phrase id="or" value="or"/>
+	</global>
+	<project><phrase id="bodytitle" value=""/>
+<phrase id="footertext" value="&amp;copy;2010 e.World Technology Ltd. All rights reserved."/>
+<menu id="1"><phrase id="menutext" value="alerta"/>
+</menu>
+<menu id="2"><phrase id="menutext" value="alerta config"/>
+</menu>
+<menu id="3"><phrase id="menutext" value="aporte"/>
+</menu>
+<menu id="4"><phrase id="menutext" value="area tematica"/>
+</menu>
+<menu id="5"><phrase id="menutext" value="beneficiario"/>
+</menu>
+<menu id="6"><phrase id="menutext" value="beneficiario historial"/>
+</menu>
+<menu id="7"><phrase id="menutext" value="beneficiario tipo"/>
+</menu>
+<menu id="8"><phrase id="menutext" value="beneficiarios esperados"/>
+</menu>
+<menu id="9"><phrase id="menutext" value="beneficiarios esperados hitos"/>
+</menu>
+<menu id="10"><phrase id="menutext" value="cabecera reportes"/>
+</menu>
+<menu id="11"><phrase id="menutext" value="cadena"/>
+</menu>
+<menu id="12"><phrase id="menutext" value="columnas reporte"/>
+</menu>
+<menu id="13"><phrase id="menutext" value="componente"/>
+</menu>
+<menu id="14"><phrase id="menutext" value="componente historial"/>
+</menu>
+<menu id="15"><phrase id="menutext" value="componente periodo"/>
+</menu>
+<menu id="16"><phrase id="menutext" value="comunidad"/>
+</menu>
+<menu id="17"><phrase id="menutext" value="contact area subarea"/>
+</menu>
+<menu id="18"><phrase id="menutext" value="contact area subarea clon"/>
+</menu>
+<menu id="19"><phrase id="menutext" value="contact categorie"/>
+</menu>
+<menu id="20"><phrase id="menutext" value="contact categorie clon"/>
+</menu>
+<menu id="21"><phrase id="menutext" value="contact subcategorie"/>
+</menu>
+<menu id="22"><phrase id="menutext" value="contact subcategorie clon"/>
+</menu>
+<menu id="23"><phrase id="menutext" value="contacto"/>
+</menu>
+<menu id="24"><phrase id="menutext" value="contacto area"/>
+</menu>
+<menu id="25"><phrase id="menutext" value="contacto area clon"/>
+</menu>
+<menu id="26"><phrase id="menutext" value="contacto categoria"/>
+</menu>
+<menu id="27"><phrase id="menutext" value="contacto categoria clon"/>
+</menu>
+<menu id="28"><phrase id="menutext" value="contacto clon"/>
+</menu>
+<menu id="29"><phrase id="menutext" value="contacto persona"/>
+</menu>
+<menu id="30"><phrase id="menutext" value="contacto persona clon"/>
+</menu>
+<menu id="31"><phrase id="menutext" value="contacto subarea"/>
+</menu>
+<menu id="32"><phrase id="menutext" value="contacto subarea clon"/>
+</menu>
+<menu id="33"><phrase id="menutext" value="contacto subcategoria"/>
+</menu>
+<menu id="34"><phrase id="menutext" value="contacto subcategoria clon"/>
+</menu>
+<menu id="35"><phrase id="menutext" value="contactopersona contacto"/>
+</menu>
+<menu id="36"><phrase id="menutext" value="contactopersona contacto clon"/>
+</menu>
+<menu id="37"><phrase id="menutext" value="contactospersonacontactos"/>
+</menu>
+<menu id="38"><phrase id="menutext" value="departamento"/>
+</menu>
+<menu id="39"><phrase id="menutext" value="documento"/>
+</menu>
+<menu id="40"><phrase id="menutext" value="etapa requisitos"/>
+</menu>
+<menu id="41"><phrase id="menutext" value="evento"/>
+</menu>
+<menu id="42"><phrase id="menutext" value="evento asistencia"/>
+</menu>
+<menu id="43"><phrase id="menutext" value="evento personal"/>
+</menu>
+<menu id="44"><phrase id="menutext" value="evento tipo"/>
+</menu>
+<menu id="45"><phrase id="menutext" value="financiamiento tipo"/>
+</menu>
+<menu id="46"><phrase id="menutext" value="hito"/>
+</menu>
+<menu id="47"><phrase id="menutext" value="hito historial"/>
+</menu>
+<menu id="48"><phrase id="menutext" value="indicador componente"/>
+</menu>
+<menu id="49"><phrase id="menutext" value="indicador global"/>
+</menu>
+<menu id="50"><phrase id="menutext" value="indicador periodo"/>
+</menu>
+<menu id="51"><phrase id="menutext" value="indicadorproyecto"/>
+</menu>
+<menu id="52"><phrase id="menutext" value="indicadorproyecto periodo"/>
+</menu>
+<menu id="53"><phrase id="menutext" value="listaactividad"/>
+</menu>
+<menu id="54"><phrase id="menutext" value="logo reporte"/>
+</menu>
+<menu id="55"><phrase id="menutext" value="modulo"/>
+</menu>
+<menu id="56"><phrase id="menutext" value="municipio"/>
+</menu>
+<menu id="57"><phrase id="menutext" value="nivel 1"/>
+</menu>
+<menu id="58"><phrase id="menutext" value="nivel 1 historial"/>
+</menu>
+<menu id="59"><phrase id="menutext" value="nivel 1 hito"/>
+</menu>
+<menu id="60"><phrase id="menutext" value="nivel 1 hito historial"/>
+</menu>
+<menu id="61"><phrase id="menutext" value="nivel 2"/>
+</menu>
+<menu id="62"><phrase id="menutext" value="nivel 2 historial"/>
+</menu>
+<menu id="63"><phrase id="menutext" value="nivel 2 hito"/>
+</menu>
+<menu id="64"><phrase id="menutext" value="nivel 2 hito historial"/>
+</menu>
+<menu id="65"><phrase id="menutext" value="nivel 3"/>
+</menu>
+<menu id="66"><phrase id="menutext" value="nivel 3 historial"/>
+</menu>
+<menu id="67"><phrase id="menutext" value="nivel 3 hito"/>
+</menu>
+<menu id="68"><phrase id="menutext" value="nivel 3 hito historial"/>
+</menu>
+<menu id="69"><phrase id="menutext" value="pago"/>
+</menu>
+<menu id="70"><phrase id="menutext" value="pais"/>
+</menu>
+<menu id="71"><phrase id="menutext" value="periodicidad"/>
+</menu>
+<menu id="72"><phrase id="menutext" value="planificacion aporte"/>
+</menu>
+<menu id="73"><phrase id="menutext" value="planificacion pago"/>
+</menu>
+<menu id="74"><phrase id="menutext" value="proceso etapa"/>
+</menu>
+<menu id="75"><phrase id="menutext" value="proceso tipo"/>
+</menu>
+<menu id="76"><phrase id="menutext" value="programa"/>
+</menu>
+<menu id="77"><phrase id="menutext" value="provincia"/>
+</menu>
+<menu id="78"><phrase id="menutext" value="proyecto"/>
+</menu>
+<menu id="79"><phrase id="menutext" value="proyecto aporte"/>
+</menu>
+<menu id="80"><phrase id="menutext" value="proyecto beneficiario"/>
+</menu>
+<menu id="81"><phrase id="menutext" value="proyecto cadena"/>
+</menu>
+<menu id="82"><phrase id="menutext" value="proyecto ciclo"/>
+</menu>
+<menu id="83"><phrase id="menutext" value="proyecto comunidad"/>
+</menu>
+<menu id="84"><phrase id="menutext" value="proyecto demandante"/>
+</menu>
+<menu id="85"><phrase id="menutext" value="proyecto etapa"/>
+</menu>
+<menu id="86"><phrase id="menutext" value="proyecto financiador"/>
+</menu>
+<menu id="87"><phrase id="menutext" value="proyecto proceso"/>
+</menu>
+<menu id="88"><phrase id="menutext" value="proyecto requisito"/>
+</menu>
+<menu id="89"><phrase id="menutext" value="proyecto responsables"/>
+</menu>
+<menu id="90"><phrase id="menutext" value="proyecto responsables hitos"/>
+</menu>
+<menu id="91"><phrase id="menutext" value="proyecto responsables hitos historial"/>
+</menu>
+<menu id="92"><phrase id="menutext" value="proyecto tipo"/>
+</menu>
+<menu id="93"><phrase id="menutext" value="proyectoactividad"/>
+</menu>
+<menu id="94"><phrase id="menutext" value="proyectobeneficiario actividad"/>
+</menu>
+<menu id="95"><phrase id="menutext" value="rep 1 main proyectosporprogramadepartamento"/>
+</menu>
+<menu id="96"><phrase id="menutext" value="rep 1 proyectosporprogramadepartamento"/>
+</menu>
+<menu id="97"><phrase id="menutext" value="rep 2 comunidadesporprograma"/>
+</menu>
+<menu id="98"><phrase id="menutext" value="rep 4 listaoferdemporregionproy"/>
+</menu>
+<menu id="99"><phrase id="menutext" value="rep 5 seguimientoaportes"/>
+</menu>
+<menu id="100"><phrase id="menutext" value="rep 7 participacionfinanciadores"/>
+</menu>
+<menu id="101"><phrase id="menutext" value="rep 8 resumenavanceproyecto"/>
+</menu>
+<menu id="102"><phrase id="menutext" value="seg grupos"/>
+</menu>
+<menu id="103"><phrase id="menutext" value="seg log"/>
+</menu>
+<menu id="104"><phrase id="menutext" value="seg objetos"/>
+</menu>
+<menu id="105"><phrase id="menutext" value="seg opciones"/>
+</menu>
+<menu id="106"><phrase id="menutext" value="seg privilegios grupo"/>
+</menu>
+<menu id="107"><phrase id="menutext" value="seg privilegios individuales"/>
+</menu>
+<menu id="108"><phrase id="menutext" value="seg tipos objetos"/>
+</menu>
+<menu id="109"><phrase id="menutext" value="seg usuarios"/>
+</menu>
+<menu id="110"><phrase id="menutext" value="seg usuarios grupos"/>
+</menu>
+<menu id="111"><phrase id="menutext" value="solonombrecontactos"/>
+</menu>
+<menu id="112"><phrase id="menutext" value="subestado"/>
+</menu>
+<menu id="113"><phrase id="menutext" value="tipo financiador"/>
+</menu>
+<menu id="114"><phrase id="menutext" value="transaccion contable"/>
+</menu>
+<menu id="115"><phrase id="menutext" value="unidad"/>
+</menu>
+<table id="alerta"><phrase id="tblcaption" value="alerta"/>
+<field id="ale_cod"><phrase id="fldcaption" value="ale cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ale_usu_cod"><phrase id="fldcaption" value="ale usu cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ale_lun"><phrase id="fldcaption" value="ale lun"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ale_mar"><phrase id="fldcaption" value="ale mar"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ale_mie"><phrase id="fldcaption" value="ale mie"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ale_jue"><phrase id="fldcaption" value="ale jue"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ale_vie"><phrase id="fldcaption" value="ale vie"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ale_sab"><phrase id="fldcaption" value="ale sab"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ale_dom"><phrase id="fldcaption" value="ale dom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="alerta_config"><phrase id="tblcaption" value="alerta config"/>
+<field id="alc_cod"><phrase id="fldcaption" value="alc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_usu_cod"><phrase id="fldcaption" value="alc usu cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_pro_cod"><phrase id="fldcaption" value="alc pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_ppt_cod"><phrase id="fldcaption" value="alc ppt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_pro"><phrase id="fldcaption" value="alc pro"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_hit"><phrase id="fldcaption" value="alc hit"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_prc"><phrase id="fldcaption" value="alc prc"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_etp"><phrase id="fldcaption" value="alc etp"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_fin"><phrase id="fldcaption" value="alc fin"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="alc_apt"><phrase id="fldcaption" value="alc apt"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="aporte"><phrase id="tblcaption" value="aporte"/>
+<field id="apo_cod"><phrase id="fldcaption" value="apo cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="apo_tra_cod"><phrase id="fldcaption" value="apo tra cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="apo_pap_cod"><phrase id="fldcaption" value="apo pap cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="area_tematica"><phrase id="tblcaption" value="area tematica"/>
+<field id="ate_cod"><phrase id="fldcaption" value="ate cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ate_nom"><phrase id="fldcaption" value="ate nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ate_des"><phrase id="fldcaption" value="ate des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="beneficiario"><phrase id="tblcaption" value="beneficiario"/>
+<field id="ben_cod"><phrase id="fldcaption" value="ben cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_doc"><phrase id="fldcaption" value="ben doc"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_nom"><phrase id="fldcaption" value="ben nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_app"><phrase id="fldcaption" value="ben app"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_apm"><phrase id="fldcaption" value="ben apm"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_fen"><phrase id="fldcaption" value="ben fen"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_sex"><phrase id="fldcaption" value="ben sex"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_bet_cod"><phrase id="fldcaption" value="ben bet cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_lat"><phrase id="fldcaption" value="ben lat"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_lon"><phrase id="fldcaption" value="ben lon"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_alt"><phrase id="fldcaption" value="ben alt"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben_jfe"><phrase id="fldcaption" value="ben jfe"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="beneficiario_historial"><phrase id="tblcaption" value="beneficiario historial"/>
+<field id="beh_cod"><phrase id="fldcaption" value="beh cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="beh_pbe_cod"><phrase id="fldcaption" value="beh pbe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="beh_fin"><phrase id="fldcaption" value="beh fin"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="beh_feg"><phrase id="fldcaption" value="beh feg"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="beh_obs_ing"><phrase id="fldcaption" value="beh obs ing"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="beh_obs_egr"><phrase id="fldcaption" value="beh obs egr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="beneficiario_tipo"><phrase id="tblcaption" value="beneficiario tipo"/>
+<field id="bet_cod"><phrase id="fldcaption" value="bet cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bet_nom"><phrase id="fldcaption" value="bet nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="beneficiarios_esperados"><phrase id="tblcaption" value="beneficiarios esperados"/>
+<field id="obj_cod"><phrase id="fldcaption" value="obj cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_pro_cod"><phrase id="fldcaption" value="obj pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_pac_cod"><phrase id="fldcaption" value="obj pac cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_niv"><phrase id="fldcaption" value="obj niv"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_dep_cod"><phrase id="fldcaption" value="obj dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_prv_cod"><phrase id="fldcaption" value="obj prv cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_mun_cod"><phrase id="fldcaption" value="obj mun cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_com_cod"><phrase id="fldcaption" value="obj com cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="beneficiarios_esperados_hitos"><phrase id="tblcaption" value="beneficiarios esperados hitos"/>
+<field id="bhi_cod"><phrase id="fldcaption" value="bhi cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_hit_cod"><phrase id="fldcaption" value="bhi hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_obj_cod"><phrase id="fldcaption" value="bhi obj cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_hes"><phrase id="fldcaption" value="bhi hes"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_mes"><phrase id="fldcaption" value="bhi mes"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_hej"><phrase id="fldcaption" value="bhi hej"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_mej"><phrase id="fldcaption" value="bhi mej"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_hin"><phrase id="fldcaption" value="bhi hin"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_min"><phrase id="fldcaption" value="bhi min"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_obs"><phrase id="fldcaption" value="bhi obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bhi_ban"><phrase id="fldcaption" value="bhi ban"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="cabecera_reportes"><phrase id="tblcaption" value="cabecera reportes"/>
+<field id="cre_cod"><phrase id="fldcaption" value="cre cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cre_lor_cod"><phrase id="fldcaption" value="cre lor cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cre_ord"><phrase id="fldcaption" value="cre ord"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cre_tit"><phrase id="fldcaption" value="cre tit"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cre_reg"><phrase id="fldcaption" value="cre reg"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cre_ver"><phrase id="fldcaption" value="cre ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cre_sql"><phrase id="fldcaption" value="cre sql"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cre_sta"><phrase id="fldcaption" value="cre sta"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="cadena"><phrase id="tblcaption" value="cadena"/>
+<field id="cad_cod"><phrase id="fldcaption" value="cad cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cd_pgr_cod"><phrase id="fldcaption" value="cd pgr cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cad_nom"><phrase id="fldcaption" value="cad nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="columnas_reporte"><phrase id="tblcaption" value="columnas reporte"/>
+<field id="cor_cod"><phrase id="fldcaption" value="cor cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_cre_cod"><phrase id="fldcaption" value="cor cre cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_nom"><phrase id="fldcaption" value="cor nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_tit"><phrase id="fldcaption" value="cor tit"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_tip"><phrase id="fldcaption" value="cor tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_sql"><phrase id="fldcaption" value="cor sql"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_vis"><phrase id="fldcaption" value="cor vis"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_vib"><phrase id="fldcaption" value="cor vib"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_ord"><phrase id="fldcaption" value="cor ord"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_sco"><phrase id="fldcaption" value="cor sco"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_fun"><phrase id="fldcaption" value="cor fun"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cor_gru"><phrase id="fldcaption" value="cor gru"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="componente"><phrase id="tblcaption" value="componente"/>
+<field id="cmp_cod"><phrase id="fldcaption" value="cmp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_nom"><phrase id="fldcaption" value="cmp nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_obs"><phrase id="fldcaption" value="cmp obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_fin"><phrase id="fldcaption" value="cmp fin"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_ffi"><phrase id="fldcaption" value="cmp ffi"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="componente_historial"><phrase id="tblcaption" value="componente historial"/>
+<field id="cmh_cod"><phrase id="fldcaption" value="cmh cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmh_cmp_cod"><phrase id="fldcaption" value="cmh cmp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmh_des"><phrase id="fldcaption" value="cmh des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmh_ver"><phrase id="fldcaption" value="cmh ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="componente_periodo"><phrase id="tblcaption" value="componente periodo"/>
+<field id="cpe_cod"><phrase id="fldcaption" value="cpe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_cmp_cod"><phrase id="fldcaption" value="cpe cmp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_fec"><phrase id="fldcaption" value="cpe fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_ver"><phrase id="fldcaption" value="cpe ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="comunidad"><phrase id="tblcaption" value="comunidad"/>
+<field id="com_dep_cod"><phrase id="fldcaption" value="com dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_prv_cod"><phrase id="fldcaption" value="com prv cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_mun_cod"><phrase id="fldcaption" value="com mun cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_cor"><phrase id="fldcaption" value="com cor"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_cod"><phrase id="fldcaption" value="com cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_nom"><phrase id="fldcaption" value="com nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_clo"><phrase id="fldcaption" value="com clo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_pob"><phrase id="fldcaption" value="com pob"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_hom"><phrase id="fldcaption" value="com hom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_muj"><phrase id="fldcaption" value="com muj"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_viv"><phrase id="fldcaption" value="com viv"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cod_com_auto"><phrase id="fldcaption" value="cod com auto"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contact_area_subarea"><phrase id="tblcaption" value="contact area subarea"/>
+<field id="cas_cod"><phrase id="fldcaption" value="cas cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cas_con_cod"><phrase id="fldcaption" value="cas con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cas_car_cod"><phrase id="fldcaption" value="cas car cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cas_csa_cod"><phrase id="fldcaption" value="cas csa cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contact_area_subarea_clon"><phrase id="tblcaption" value="contact area subarea clon"/>
+<field id="cas_cod"><phrase id="fldcaption" value="cas cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cas_con_cod"><phrase id="fldcaption" value="cas con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cas_car_cod"><phrase id="fldcaption" value="cas car cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cas_csa_cod"><phrase id="fldcaption" value="cas csa cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contact_categorie"><phrase id="tblcaption" value="contact categorie"/>
+<field id="cc1_cod"><phrase id="fldcaption" value="cc 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cc1_con_cod"><phrase id="fldcaption" value="cc 1 con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cc1_cca_cod"><phrase id="fldcaption" value="cc 1 cca cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contact_categorie_clon"><phrase id="tblcaption" value="contact categorie clon"/>
+<field id="cc1_cod"><phrase id="fldcaption" value="cc 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cc1_con_cod"><phrase id="fldcaption" value="cc 1 con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cc1_cca_cod"><phrase id="fldcaption" value="cc 1 cca cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contact_subcategorie"><phrase id="tblcaption" value="contact subcategorie"/>
+<field id="cs1_cod"><phrase id="fldcaption" value="cs 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cs1_con_cod"><phrase id="fldcaption" value="cs 1 con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cs1_csc_cod"><phrase id="fldcaption" value="cs 1 csc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contact_subcategorie_clon"><phrase id="tblcaption" value="contact subcategorie clon"/>
+<field id="cs1_cod"><phrase id="fldcaption" value="cs 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cs1_con_cod"><phrase id="fldcaption" value="cs 1 con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cs1_csc_cod"><phrase id="fldcaption" value="cs 1 csc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto"><phrase id="tblcaption" value="contacto"/>
+<field id="con_cod"><phrase id="fldcaption" value="con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_nom"><phrase id="fldcaption" value="con nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_sig"><phrase id="fldcaption" value="con sig"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_nit"><phrase id="fldcaption" value="con nit"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_dir"><phrase id="fldcaption" value="con dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_te1"><phrase id="fldcaption" value="con te 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_te2"><phrase id="fldcaption" value="con te 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_cel"><phrase id="fldcaption" value="con cel"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_fax"><phrase id="fldcaption" value="con fax"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_ma1"><phrase id="fldcaption" value="con ma 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_ma2"><phrase id="fldcaption" value="con ma 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_www"><phrase id="fldcaption" value="con www"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_dmd"><phrase id="fldcaption" value="con dmd"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_pai_cod"><phrase id="fldcaption" value="con pai cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_dep_cod"><phrase id="fldcaption" value="con dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_prv_cod"><phrase id="fldcaption" value="con prv cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_mun_cod"><phrase id="fldcaption" value="con mun cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_fin"><phrase id="fldcaption" value="con fin"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_cof"><phrase id="fldcaption" value="con cof"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_ofe"><phrase id="fldcaption" value="con ofe"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_dem"><phrase id="fldcaption" value="con dem"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_otr"><phrase id="fldcaption" value="con otr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_soc"><phrase id="fldcaption" value="con soc"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_fun"><phrase id="fldcaption" value="con fun"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_agr"><phrase id="fldcaption" value="con agr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_pri"><phrase id="fldcaption" value="con pri"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_act"><phrase id="fldcaption" value="con act"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_pro"><phrase id="fldcaption" value="con pro"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_geo"><phrase id="fldcaption" value="con geo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_obs"><phrase id="fldcaption" value="con obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_area"><phrase id="tblcaption" value="contacto area"/>
+<field id="car_cod"><phrase id="fldcaption" value="car cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="car_nom"><phrase id="fldcaption" value="car nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="car_des"><phrase id="fldcaption" value="car des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_area_clon"><phrase id="tblcaption" value="contacto area clon"/>
+<field id="car_cod"><phrase id="fldcaption" value="car cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="car_nom"><phrase id="fldcaption" value="car nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="car_des"><phrase id="fldcaption" value="car des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="car_tip"><phrase id="fldcaption" value="car tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_categoria"><phrase id="tblcaption" value="contacto categoria"/>
+<field id="cca_cod"><phrase id="fldcaption" value="cca cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cca_nom"><phrase id="fldcaption" value="cca nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cca_des"><phrase id="fldcaption" value="cca des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_categoria_clon"><phrase id="tblcaption" value="contacto categoria clon"/>
+<field id="cca_cod"><phrase id="fldcaption" value="cca cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cca_nom"><phrase id="fldcaption" value="cca nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cca_des"><phrase id="fldcaption" value="cca des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cca_tip"><phrase id="fldcaption" value="cca tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_clon"><phrase id="tblcaption" value="contacto clon"/>
+<field id="con_cod"><phrase id="fldcaption" value="con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_nom"><phrase id="fldcaption" value="con nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_sig"><phrase id="fldcaption" value="con sig"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_nit"><phrase id="fldcaption" value="con nit"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_dir"><phrase id="fldcaption" value="con dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_te1"><phrase id="fldcaption" value="con te 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_te2"><phrase id="fldcaption" value="con te 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_cel"><phrase id="fldcaption" value="con cel"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_fax"><phrase id="fldcaption" value="con fax"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_ma1"><phrase id="fldcaption" value="con ma 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_ma2"><phrase id="fldcaption" value="con ma 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_www"><phrase id="fldcaption" value="con www"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_pai_cod"><phrase id="fldcaption" value="con pai cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_dep_cod"><phrase id="fldcaption" value="con dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_prv_cod"><phrase id="fldcaption" value="con prv cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_mun_cod"><phrase id="fldcaption" value="con mun cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_fin"><phrase id="fldcaption" value="con fin"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_cof"><phrase id="fldcaption" value="con cof"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_ofe"><phrase id="fldcaption" value="con ofe"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_dem"><phrase id="fldcaption" value="con dem"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_otr"><phrase id="fldcaption" value="con otr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_soc"><phrase id="fldcaption" value="con soc"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_fun"><phrase id="fldcaption" value="con fun"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_agr"><phrase id="fldcaption" value="con agr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_pri"><phrase id="fldcaption" value="con pri"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_act"><phrase id="fldcaption" value="con act"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_pro"><phrase id="fldcaption" value="con pro"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_geo"><phrase id="fldcaption" value="con geo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_obs"><phrase id="fldcaption" value="con obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_tip"><phrase id="fldcaption" value="con tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_pro2"><phrase id="fldcaption" value="con pro 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_ser"><phrase id="fldcaption" value="con ser"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_tec"><phrase id="fldcaption" value="con tec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_act2"><phrase id="fldcaption" value="con act 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_persona"><phrase id="tblcaption" value="contacto persona"/>
+<field id="cpe_cod"><phrase id="fldcaption" value="cpe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_ci"><phrase id="fldcaption" value="cpe ci"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_nom"><phrase id="fldcaption" value="cpe nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_app"><phrase id="fldcaption" value="cpe app"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_apm"><phrase id="fldcaption" value="cpe apm"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_sex"><phrase id="fldcaption" value="cpe sex"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_fec"><phrase id="fldcaption" value="cpe fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_dep_cod"><phrase id="fldcaption" value="cpe dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_dir"><phrase id="fldcaption" value="cpe dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_cel"><phrase id="fldcaption" value="cpe cel"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_te1"><phrase id="fldcaption" value="cpe te 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_te2"><phrase id="fldcaption" value="cpe te 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_int"><phrase id="fldcaption" value="cpe int"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_fax"><phrase id="fldcaption" value="cpe fax"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_mai"><phrase id="fldcaption" value="cpe mai"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_mai2"><phrase id="fldcaption" value="cpe mai 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_car"><phrase id="fldcaption" value="cpe car"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_pro"><phrase id="fldcaption" value="cpe pro"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_ocu"><phrase id="fldcaption" value="cpe ocu"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_act"><phrase id="fldcaption" value="cpe act"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_obs"><phrase id="fldcaption" value="cpe obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_persona_clon"><phrase id="tblcaption" value="contacto persona clon"/>
+<field id="cpe_cod"><phrase id="fldcaption" value="cpe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_ci"><phrase id="fldcaption" value="cpe ci"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_nom"><phrase id="fldcaption" value="cpe nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_app"><phrase id="fldcaption" value="cpe app"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_apm"><phrase id="fldcaption" value="cpe apm"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_sex"><phrase id="fldcaption" value="cpe sex"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_fec"><phrase id="fldcaption" value="cpe fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_dep_cod"><phrase id="fldcaption" value="cpe dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_dir"><phrase id="fldcaption" value="cpe dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_cel"><phrase id="fldcaption" value="cpe cel"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_te1"><phrase id="fldcaption" value="cpe te 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_te2"><phrase id="fldcaption" value="cpe te 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_int"><phrase id="fldcaption" value="cpe int"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_fax"><phrase id="fldcaption" value="cpe fax"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_mai"><phrase id="fldcaption" value="cpe mai"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_mai2"><phrase id="fldcaption" value="cpe mai 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_car"><phrase id="fldcaption" value="cpe car"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_pro"><phrase id="fldcaption" value="cpe pro"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_ocu"><phrase id="fldcaption" value="cpe ocu"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_act"><phrase id="fldcaption" value="cpe act"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_obs"><phrase id="fldcaption" value="cpe obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpe_tip"><phrase id="fldcaption" value="cpe tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_subarea"><phrase id="tblcaption" value="contacto subarea"/>
+<field id="csa_cod"><phrase id="fldcaption" value="csa cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_car_cod"><phrase id="fldcaption" value="csa car cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_nom"><phrase id="fldcaption" value="csa nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_des"><phrase id="fldcaption" value="csa des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_subarea_clon"><phrase id="tblcaption" value="contacto subarea clon"/>
+<field id="csa_cod"><phrase id="fldcaption" value="csa cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_car_cod"><phrase id="fldcaption" value="csa car cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_nom"><phrase id="fldcaption" value="csa nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_des"><phrase id="fldcaption" value="csa des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_tip"><phrase id="fldcaption" value="csa tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_subcategoria"><phrase id="tblcaption" value="contacto subcategoria"/>
+<field id="csc_cca_cod"><phrase id="fldcaption" value="csc cca cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_cod"><phrase id="fldcaption" value="csc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_nom"><phrase id="fldcaption" value="csc nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_des"><phrase id="fldcaption" value="csc des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_subcategoria_clon"><phrase id="tblcaption" value="contacto subcategoria clon"/>
+<field id="csc_cod"><phrase id="fldcaption" value="csc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_cca_cod"><phrase id="fldcaption" value="csc cca cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_nom"><phrase id="fldcaption" value="csc nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_des"><phrase id="fldcaption" value="csc des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_tip"><phrase id="fldcaption" value="csc tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contactopersona_contacto"><phrase id="tblcaption" value="contactopersona contacto"/>
+<field id="cpc_cod"><phrase id="fldcaption" value="cpc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpc_cpe_cod"><phrase id="fldcaption" value="cpc cpe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpc_con_cod"><phrase id="fldcaption" value="cpc con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpc_pco"><phrase id="fldcaption" value="cpc pco"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contactopersona_contacto_clon"><phrase id="tblcaption" value="contactopersona contacto clon"/>
+<field id="cpc_cod"><phrase id="fldcaption" value="cpc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpc_con_cod"><phrase id="fldcaption" value="cpc con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpc_cpe_cod"><phrase id="fldcaption" value="cpc cpe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpc_pco"><phrase id="fldcaption" value="cpc pco"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contactospersonacontactos"><phrase id="tblcaption" value="contactospersonacontactos"/>
+<phrase id="tblpagecaption1" value=""/>
+<field id="con_cod"><phrase id="fldcaption" value="con cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_nom"><phrase id="fldcaption" value="con nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_sig"><phrase id="fldcaption" value="con sig"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_nit"><phrase id="fldcaption" value="con nit"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_dir"><phrase id="fldcaption" value="con dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_te1"><phrase id="fldcaption" value="con te 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_cel"><phrase id="fldcaption" value="con cel"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_fax"><phrase id="fldcaption" value="con fax"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_ma1"><phrase id="fldcaption" value="con ma 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_www"><phrase id="fldcaption" value="con www"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="con_obs"><phrase id="fldcaption" value="con obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cpersona"><phrase id="fldcaption" value="cpersona"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="departamento"><phrase id="tblcaption" value="departamento"/>
+<field id="dep_pai_cod"><phrase id="fldcaption" value="dep pai cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_cod"><phrase id="fldcaption" value="dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_nom"><phrase id="fldcaption" value="dep nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_abr"><phrase id="fldcaption" value="dep abr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_pob"><phrase id="fldcaption" value="dep pob"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_hom"><phrase id="fldcaption" value="dep hom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_muj"><phrase id="fldcaption" value="dep muj"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_viv"><phrase id="fldcaption" value="dep viv"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="documento"><phrase id="tblcaption" value="documento"/>
+<field id="doc_cod"><phrase id="fldcaption" value="doc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="doc_fil"><phrase id="fldcaption" value="doc fil"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="doc_fec"><phrase id="fldcaption" value="doc fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="doc_nom"><phrase id="fldcaption" value="doc nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="doc_des"><phrase id="fldcaption" value="doc des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="doc_usu_cod"><phrase id="fldcaption" value="doc usu cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="doc_ver"><phrase id="fldcaption" value="doc ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="doc_sta"><phrase id="fldcaption" value="doc sta"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="etapa_requisitos"><phrase id="tblcaption" value="etapa requisitos"/>
+<phrase id="tblpagecaption1" value=""/>
+<field id="etr_cod"><phrase id="fldcaption" value="etr cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="etr_pet_cod"><phrase id="fldcaption" value="etr pet cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="etr_nom"><phrase id="fldcaption" value="etr nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="etr_obs"><phrase id="fldcaption" value="etr obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="evento"><phrase id="tblcaption" value="Evento"/>
+<phrase id="tblpagecaption1" value=""/>
+<field id="eve_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_evt_cod"><phrase id="fldcaption" value="Evento Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_dep_cod"><phrase id="fldcaption" value="Departamento"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_prv_cod"><phrase id="fldcaption" value="Provincia"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_mun_cod"><phrase id="fldcaption" value="Municipio"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_com_cod"><phrase id="fldcaption" value="Comunidad"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_lug"><phrase id="fldcaption" value="Lugar"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_des"><phrase id="fldcaption" value="Descripci&amp;oacute;n"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_obj"><phrase id="fldcaption" value="Objetivo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_res"><phrase id="fldcaption" value="Resultado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_dur"><phrase id="fldcaption" value="Duraci&amp;oacute;n"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fei"><phrase id="fldcaption" value="Fec.Inicio"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fef"><phrase id="fldcaption" value="Fec.Final"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_dis"><phrase id="fldcaption" value="Disertantes"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_com"><phrase id="fldcaption" value="Comentarios"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_hom"><phrase id="fldcaption" value="NroHombres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_muj"><phrase id="fldcaption" value="NroMujeres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_for"><phrase id="fldcaption" value="Formato"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_dem"><phrase id="fldcaption" value="Demanda"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_sta"><phrase id="fldcaption" value="Estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_lo1"><phrase id="fldcaption" value="Logo extra"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_tx1"><phrase id="fldcaption" value="Inicio Motivo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_tit"><phrase id="fldcaption" value="Titulo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_tx2"><phrase id="fldcaption" value="Motivo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_ftx"><phrase id="fldcaption" value="Fecha desde-hasta"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi1_a"><phrase id="fldcaption" value="Nombre1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi1_b"><phrase id="fldcaption" value="Cargo1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi1_c"><phrase id="fldcaption" value="Institucion1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi2_a"><phrase id="fldcaption" value="Nombre2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi2_b"><phrase id="fldcaption" value="Cargo2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi2_c"><phrase id="fldcaption" value="Institucion2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi3_a"><phrase id="fldcaption" value="Nombre3"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi3_b"><phrase id="fldcaption" value="Cargo3"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi3_c"><phrase id="fldcaption" value="Institucion3"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi1"><phrase id="fldcaption" value="Firma imagen1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi2"><phrase id="fldcaption" value="Firma imagen2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eve_fi3"><phrase id="fldcaption" value="Firma imagen3"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="evento_asistencia"><phrase id="tblcaption" value="evento asistencia"/>
+<field id="eas_cod"><phrase id="fldcaption" value="eas cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eas_eve_cod"><phrase id="fldcaption" value="eas eve cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eas_cpe_cod"><phrase id="fldcaption" value="eas cpe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eas_inv"><phrase id="fldcaption" value="eas inv"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eas_par"><phrase id="fldcaption" value="eas par"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="eas_gaf"><phrase id="fldcaption" value="eas gaf"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="evento_personal"><phrase id="tblcaption" value="evento personal"/>
+<field id="epe_cod"><phrase id="fldcaption" value="epe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="epe_eve_cod"><phrase id="fldcaption" value="epe eve cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="epe_cpe_cod"><phrase id="fldcaption" value="epe cpe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="epe_res"><phrase id="fldcaption" value="epe res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="epe_obs"><phrase id="fldcaption" value="epe obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="evento_tipo"><phrase id="tblcaption" value="evento tipo"/>
+<field id="evt_cod"><phrase id="fldcaption" value="evt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="evt_nom"><phrase id="fldcaption" value="evt nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="financiamiento_tipo"><phrase id="tblcaption" value="financiamiento tipo"/>
+<field id="fti_cod"><phrase id="fldcaption" value="fti cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="fti_nom"><phrase id="fldcaption" value="fti nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="hito"><phrase id="tblcaption" value="hito"/>
+<field id="hit_cod"><phrase id="fldcaption" value="hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_pro_cod"><phrase id="fldcaption" value="hit pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_num"><phrase id="fldcaption" value="hit num"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_fec"><phrase id="fldcaption" value="hit fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="hito_historial"><phrase id="tblcaption" value="hito historial"/>
+<field id="hit_cod"><phrase id="fldcaption" value="hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_pro_cod"><phrase id="fldcaption" value="hit pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_num"><phrase id="fldcaption" value="hit num"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_fec"><phrase id="fldcaption" value="hit fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_ver"><phrase id="fldcaption" value="hit ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_fre"><phrase id="fldcaption" value="hit fre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="hit_use"><phrase id="fldcaption" value="hit use"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="indicador_componente"><phrase id="tblcaption" value="indicador componente"/>
+<field id="ico_cod"><phrase id="fldcaption" value="ico cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_igl_cod"><phrase id="fldcaption" value="ico igl cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_cmp_cod"><phrase id="fldcaption" value="ico cmp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_ipe_cod"><phrase id="fldcaption" value="ico ipe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_des"><phrase id="fldcaption" value="ico des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_def"><phrase id="fldcaption" value="ico def"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_mca"><phrase id="fldcaption" value="ico mca"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_mve"><phrase id="fldcaption" value="ico mve"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_fue"><phrase id="fldcaption" value="ico fue"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="indicador_global"><phrase id="tblcaption" value="indicador global"/>
+<field id="igl_cod"><phrase id="fldcaption" value="igl cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_uni_cod"><phrase id="fldcaption" value="igl uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_nom"><phrase id="fldcaption" value="igl nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_des"><phrase id="fldcaption" value="igl des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_def"><phrase id="fldcaption" value="igl def"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_mca"><phrase id="fldcaption" value="igl mca"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_mve"><phrase id="fldcaption" value="igl mve"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_fue"><phrase id="fldcaption" value="igl fue"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_tip"><phrase id="fldcaption" value="igl tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_cal"><phrase id="fldcaption" value="igl cal"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="indicador_periodo"><phrase id="tblcaption" value="indicador periodo"/>
+<field id="ita_cod"><phrase id="fldcaption" value="ita cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ita_ico_cod"><phrase id="fldcaption" value="ita ico cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ita_val"><phrase id="fldcaption" value="ita val"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ita_fec"><phrase id="fldcaption" value="ita fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ita_obs"><phrase id="fldcaption" value="ita obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ita_vsu"><phrase id="fldcaption" value="ita vsu"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ita_fsu"><phrase id="fldcaption" value="ita fsu"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="indicadorproyecto"><phrase id="tblcaption" value="indicadorproyecto"/>
+<field id="ipr_cod"><phrase id="fldcaption" value="ipr cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipr_ico_cod"><phrase id="fldcaption" value="ipr ico cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipr_pro_cod"><phrase id="fldcaption" value="ipr pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipr_ni3_cod"><phrase id="fldcaption" value="ipr ni 3 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipr_pac_cod"><phrase id="fldcaption" value="ipr pac cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="indicadorproyecto_periodo"><phrase id="tblcaption" value="indicadorproyecto periodo"/>
+<field id="ipp_cod"><phrase id="fldcaption" value="ipp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipp_hit_cod"><phrase id="fldcaption" value="ipp hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipp_ipr_cod"><phrase id="fldcaption" value="ipp ipr cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipp_val"><phrase id="fldcaption" value="ipp val"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipp_fec"><phrase id="fldcaption" value="ipp fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipp_obs"><phrase id="fldcaption" value="ipp obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipp_vsu"><phrase id="fldcaption" value="ipp vsu"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipp_fsu"><phrase id="fldcaption" value="ipp fsu"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="listaactividad"><phrase id="tblcaption" value="listaactividad"/>
+<field id="lac_cod"><phrase id="fldcaption" value="lac cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="lac_nom"><phrase id="fldcaption" value="lac nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="lac_des"><phrase id="fldcaption" value="lac des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="logo_reporte"><phrase id="tblcaption" value="logo reporte"/>
+<field id="lor_cod"><phrase id="fldcaption" value="lor cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="lor_url"><phrase id="fldcaption" value="lor url"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="modulo"><phrase id="tblcaption" value="modulo"/>
+<field id="mod_cod"><phrase id="fldcaption" value="mod cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mod_doc_cod"><phrase id="fldcaption" value="mod doc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mod_nom_mut"><phrase id="fldcaption" value="mod nom mut"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mod_cod_mut"><phrase id="fldcaption" value="mod cod mut"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mod_des"><phrase id="fldcaption" value="mod des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="municipio"><phrase id="tblcaption" value="municipio"/>
+<field id="mun_dep_cod"><phrase id="fldcaption" value="mun dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_prv_cod"><phrase id="fldcaption" value="mun prv cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_cod"><phrase id="fldcaption" value="mun cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_nom"><phrase id="fldcaption" value="mun nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_pob"><phrase id="fldcaption" value="mun pob"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_hom"><phrase id="fldcaption" value="mun hom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_muj"><phrase id="fldcaption" value="mun muj"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_viv"><phrase id="fldcaption" value="mun viv"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel1"><phrase id="tblcaption" value="nivel 1"/>
+<field id="ni1_cod"><phrase id="fldcaption" value="ni 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_pro_cod"><phrase id="fldcaption" value="ni 1 pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_obj"><phrase id="fldcaption" value="ni 1 obj"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_ind"><phrase id="fldcaption" value="ni 1 ind"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_obs"><phrase id="fldcaption" value="ni 1 obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_lba"><phrase id="fldcaption" value="ni 1 lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_uni_cod"><phrase id="fldcaption" value="ni 1 uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel1_historial"><phrase id="tblcaption" value="nivel 1 historial"/>
+<field id="ni1_cod"><phrase id="fldcaption" value="ni 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_pro_cod"><phrase id="fldcaption" value="ni 1 pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_obj"><phrase id="fldcaption" value="ni 1 obj"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_ind"><phrase id="fldcaption" value="ni 1 ind"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_obs"><phrase id="fldcaption" value="ni 1 obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_lba"><phrase id="fldcaption" value="ni 1 lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_uni_cod"><phrase id="fldcaption" value="ni 1 uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni1_ver"><phrase id="fldcaption" value="ni 1 ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel1_hito"><phrase id="tblcaption" value="nivel 1 hito"/>
+<field id="n1h_ni1_cod"><phrase id="fldcaption" value="n 1h ni 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_hit_cod"><phrase id="fldcaption" value="n 1h hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_lba"><phrase id="fldcaption" value="n 1h lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_met"><phrase id="fldcaption" value="n 1h met"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_res"><phrase id="fldcaption" value="n 1h res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_uni_cod"><phrase id="fldcaption" value="n 1h uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_obs"><phrase id="fldcaption" value="n 1h obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel1_hito_historial"><phrase id="tblcaption" value="nivel 1 hito historial"/>
+<field id="n1h_ni1_cod"><phrase id="fldcaption" value="n 1h ni 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_hit_cod"><phrase id="fldcaption" value="n 1h hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_lba"><phrase id="fldcaption" value="n 1h lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_met"><phrase id="fldcaption" value="n 1h met"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_res"><phrase id="fldcaption" value="n 1h res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_uni_cod"><phrase id="fldcaption" value="n 1h uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_obs"><phrase id="fldcaption" value="n 1h obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n1h_ver"><phrase id="fldcaption" value="n 1h ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel2"><phrase id="tblcaption" value="nivel 2"/>
+<field id="ni2_cod"><phrase id="fldcaption" value="ni 2 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_pro_cod"><phrase id="fldcaption" value="ni 2 pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_ni1_cod"><phrase id="fldcaption" value="ni 2 ni 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_pci_cod"><phrase id="fldcaption" value="ni 2 pci cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_obj"><phrase id="fldcaption" value="ni 2 obj"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_ind"><phrase id="fldcaption" value="ni 2 ind"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_obs"><phrase id="fldcaption" value="ni 2 obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_lba"><phrase id="fldcaption" value="ni 2 lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_uni_cod"><phrase id="fldcaption" value="ni 2 uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_ord"><phrase id="fldcaption" value="ni 2 ord"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel2_historial"><phrase id="tblcaption" value="nivel 2 historial"/>
+<field id="ni2_cod"><phrase id="fldcaption" value="ni 2 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_pro_cod"><phrase id="fldcaption" value="ni 2 pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_ni1_cod"><phrase id="fldcaption" value="ni 2 ni 1 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_pci_cod"><phrase id="fldcaption" value="ni 2 pci cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_obj"><phrase id="fldcaption" value="ni 2 obj"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_ind"><phrase id="fldcaption" value="ni 2 ind"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_obs"><phrase id="fldcaption" value="ni 2 obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_lba"><phrase id="fldcaption" value="ni 2 lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_uni_cod"><phrase id="fldcaption" value="ni 2 uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_ver"><phrase id="fldcaption" value="ni 2 ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni2_ord"><phrase id="fldcaption" value="ni 2 ord"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel2_hito"><phrase id="tblcaption" value="nivel 2 hito"/>
+<field id="n2h_ni2_cod"><phrase id="fldcaption" value="n 2h ni 2 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_hit_cod"><phrase id="fldcaption" value="n 2h hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_lba"><phrase id="fldcaption" value="n 2h lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_met"><phrase id="fldcaption" value="n 2h met"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_res"><phrase id="fldcaption" value="n 2h res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_uni_cod"><phrase id="fldcaption" value="n 2h uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_obs"><phrase id="fldcaption" value="n 2h obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel2_hito_historial"><phrase id="tblcaption" value="nivel 2 hito historial"/>
+<field id="n2h_ni2_cod"><phrase id="fldcaption" value="n 2h ni 2 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_hit_cod"><phrase id="fldcaption" value="n 2h hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_lba"><phrase id="fldcaption" value="n 2h lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_met"><phrase id="fldcaption" value="n 2h met"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_res"><phrase id="fldcaption" value="n 2h res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_uni_cod"><phrase id="fldcaption" value="n 2h uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_obs"><phrase id="fldcaption" value="n 2h obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n2h_ver"><phrase id="fldcaption" value="n 2h ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel3"><phrase id="tblcaption" value="nivel 3"/>
+<field id="ni3_cod"><phrase id="fldcaption" value="ni 3 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_pro_cod"><phrase id="fldcaption" value="ni 3 pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_ni2_cod"><phrase id="fldcaption" value="ni 3 ni 2 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_ind"><phrase id="fldcaption" value="ni 3 ind"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_obs"><phrase id="fldcaption" value="ni 3 obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_lba"><phrase id="fldcaption" value="ni 3 lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_uni_cod"><phrase id="fldcaption" value="ni 3 uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_ord"><phrase id="fldcaption" value="ni 3 ord"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel3_historial"><phrase id="tblcaption" value="nivel 3 historial"/>
+<field id="ni3_cod"><phrase id="fldcaption" value="ni 3 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_pro_cod"><phrase id="fldcaption" value="ni 3 pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_ni2_cod"><phrase id="fldcaption" value="ni 3 ni 2 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_ind"><phrase id="fldcaption" value="ni 3 ind"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_obs"><phrase id="fldcaption" value="ni 3 obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_lba"><phrase id="fldcaption" value="ni 3 lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_uni_cod"><phrase id="fldcaption" value="ni 3 uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_ver"><phrase id="fldcaption" value="ni 3 ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ni3_ord"><phrase id="fldcaption" value="ni 3 ord"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel3_hito"><phrase id="tblcaption" value="nivel 3 hito"/>
+<field id="n3h_ni3_cod"><phrase id="fldcaption" value="n 3h ni 3 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_hit_cod"><phrase id="fldcaption" value="n 3h hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_lba"><phrase id="fldcaption" value="n 3h lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_met"><phrase id="fldcaption" value="n 3h met"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_res"><phrase id="fldcaption" value="n 3h res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_cum"><phrase id="fldcaption" value="n 3h cum"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_uni_cod"><phrase id="fldcaption" value="n 3h uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_obs"><phrase id="fldcaption" value="n 3h obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_rec"><phrase id="fldcaption" value="n 3h rec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel3_hito_historial"><phrase id="tblcaption" value="nivel 3 hito historial"/>
+<field id="n3h_ni3_cod"><phrase id="fldcaption" value="n 3h ni 3 cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_hit_cod"><phrase id="fldcaption" value="n 3h hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_lba"><phrase id="fldcaption" value="n 3h lba"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_met"><phrase id="fldcaption" value="n 3h met"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_res"><phrase id="fldcaption" value="n 3h res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_cum"><phrase id="fldcaption" value="n 3h cum"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_uni_cod"><phrase id="fldcaption" value="n 3h uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_obs"><phrase id="fldcaption" value="n 3h obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_rec"><phrase id="fldcaption" value="n 3h rec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="n3h_ver"><phrase id="fldcaption" value="n 3h ver"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="pago"><phrase id="tblcaption" value="pago"/>
+<field id="pag_cod"><phrase id="fldcaption" value="pag cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pag_plp_cod"><phrase id="fldcaption" value="pag plp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pag_tra_cod"><phrase id="fldcaption" value="pag tra cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="pais"><phrase id="tblcaption" value="pais"/>
+<field id="pai_cod"><phrase id="fldcaption" value="pai cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pai_nom"><phrase id="fldcaption" value="pai nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pai_abr"><phrase id="fldcaption" value="pai abr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="periodicidad"><phrase id="tblcaption" value="periodicidad"/>
+<field id="ipe_cod"><phrase id="fldcaption" value="ipe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipe_nom"><phrase id="fldcaption" value="ipe nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipe_dias"><phrase id="fldcaption" value="ipe dias"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="planificacion_aporte"><phrase id="tblcaption" value="planificacion aporte"/>
+<field id="pap_cod"><phrase id="fldcaption" value="pap cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pap_pro_cod"><phrase id="fldcaption" value="pap pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pap_tip"><phrase id="fldcaption" value="pap tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pap_fec"><phrase id="fldcaption" value="pap fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pap_mon"><phrase id="fldcaption" value="pap mon"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pap_sta"><phrase id="fldcaption" value="pap sta"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pap_obs"><phrase id="fldcaption" value="pap obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="planificacion_pago"><phrase id="tblcaption" value="planificacion pago"/>
+<field id="plp_cod"><phrase id="fldcaption" value="plp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_pfi_cod"><phrase id="fldcaption" value="plp pfi cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_fec"><phrase id="fldcaption" value="plp fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_mon"><phrase id="fldcaption" value="plp mon"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_est"><phrase id="fldcaption" value="plp est"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_obs"><phrase id="fldcaption" value="plp obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proceso_etapa"><phrase id="tblcaption" value="proceso etapa"/>
+<field id="pet_cod"><phrase id="fldcaption" value="pet cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_prt_cod"><phrase id="fldcaption" value="pet prt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_nom"><phrase id="fldcaption" value="pet nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_ndd"><phrase id="fldcaption" value="pet ndd"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_obs"><phrase id="fldcaption" value="pet obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_ord"><phrase id="fldcaption" value="pet ord"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proceso_tipo"><phrase id="tblcaption" value="proceso tipo"/>
+<field id="prt_cod"><phrase id="fldcaption" value="prt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prt_nom"><phrase id="fldcaption" value="prt nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prt_obs"><phrase id="fldcaption" value="prt obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="programa"><phrase id="tblcaption" value="programa"/>
+<field id="pgr_cod"><phrase id="fldcaption" value="pgr cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pgr_nom"><phrase id="fldcaption" value="pgr nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pgr_id"><phrase id="fldcaption" value="pgr id"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="provincia"><phrase id="tblcaption" value="provincia"/>
+<field id="prv_dep_cod"><phrase id="fldcaption" value="prv dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_cod"><phrase id="fldcaption" value="prv cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_nom"><phrase id="fldcaption" value="prv nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_pob"><phrase id="fldcaption" value="prv pob"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_hom"><phrase id="fldcaption" value="prv hom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_muj"><phrase id="fldcaption" value="prv muj"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_viv"><phrase id="fldcaption" value="prv viv"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto"><phrase id="tblcaption" value="proyecto"/>
+<field id="pro_cod"><phrase id="fldcaption" value="pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_id"><phrase id="fldcaption" value="pro id"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_con"><phrase id="fldcaption" value="pro con"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_nom"><phrase id="fldcaption" value="pro nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_des"><phrase id="fldcaption" value="pro des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_obp"><phrase id="fldcaption" value="pro obp"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_obe"><phrase id="fldcaption" value="pro obe"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_res"><phrase id="fldcaption" value="pro res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_ind"><phrase id="fldcaption" value="pro ind"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_cex"><phrase id="fldcaption" value="pro cex"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_ofe_cod"><phrase id="fldcaption" value="pro ofe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_ate_cod"><phrase id="fldcaption" value="pro ate cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_tie"><phrase id="fldcaption" value="pro tie"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_cmp_cod"><phrase id="fldcaption" value="pro cmp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_pti_cod"><phrase id="fldcaption" value="pro pti cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_pro_cod"><phrase id="fldcaption" value="pro pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_fei"><phrase id="fldcaption" value="pro fei"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_fef"><phrase id="fldcaption" value="pro fef"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_fri"><phrase id="fldcaption" value="pro fri"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_frf"><phrase id="fldcaption" value="pro frf"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_cos"><phrase id="fldcaption" value="pro cos"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_apo"><phrase id="fldcaption" value="pro apo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_tca"><phrase id="fldcaption" value="pro tca"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_fis"><phrase id="fldcaption" value="pro fis"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_fin"><phrase id="fldcaption" value="pro fin"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_fap"><phrase id="fldcaption" value="pro fap"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_usu_cod"><phrase id="fldcaption" value="pro usu cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_sta"><phrase id="fldcaption" value="pro sta"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_sub_cod"><phrase id="fldcaption" value="pro sub cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_pgr_cod"><phrase id="fldcaption" value="pro pgr cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_ver_hit"><phrase id="fldcaption" value="pro ver hit"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_edi"><phrase id="fldcaption" value="pro edi"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_aporte"><phrase id="tblcaption" value="proyecto aporte"/>
+<field id="pyp_cod"><phrase id="fldcaption" value="pyp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pyp_pro_cod"><phrase id="fldcaption" value="pyp pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pyp_mon"><phrase id="fldcaption" value="pyp mon"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pyp_apt_cod"><phrase id="fldcaption" value="pyp apt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pyp_obs"><phrase id="fldcaption" value="pyp obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_beneficiario"><phrase id="tblcaption" value="proyecto beneficiario"/>
+<field id="pbe_cod"><phrase id="fldcaption" value="pbe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pbe_ben_cod"><phrase id="fldcaption" value="pbe ben cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pbe_dem_cod"><phrase id="fldcaption" value="pbe dem cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pbe_pco_cod"><phrase id="fldcaption" value="pbe pco cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pbe_pro_cod"><phrase id="fldcaption" value="pbe pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pbe_obs"><phrase id="fldcaption" value="pbe obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_cadena"><phrase id="tblcaption" value="proyecto cadena"/>
+<field id="pca_cod"><phrase id="fldcaption" value="pca cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pca_pro_cod"><phrase id="fldcaption" value="pca pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pca_cad_cod"><phrase id="fldcaption" value="pca cad cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_ciclo"><phrase id="tblcaption" value="proyecto ciclo"/>
+<field id="pci_cod"><phrase id="fldcaption" value="pci cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pci_nom"><phrase id="fldcaption" value="pci nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pci_obs"><phrase id="fldcaption" value="pci obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_comunidad"><phrase id="tblcaption" value="proyecto comunidad"/>
+<field id="pco_cod"><phrase id="fldcaption" value="pco cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pco_pro_cod"><phrase id="fldcaption" value="pco pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pco_dep_cod"><phrase id="fldcaption" value="pco dep cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pco_prv_cod"><phrase id="fldcaption" value="pco prv cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pco_mun_cod"><phrase id="fldcaption" value="pco mun cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pco_com_cod"><phrase id="fldcaption" value="pco com cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_demandante"><phrase id="tblcaption" value="proyecto demandante"/>
+<field id="pde_cod"><phrase id="fldcaption" value="pde cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pde_pro_cod"><phrase id="fldcaption" value="pde pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pde_dem_cod"><phrase id="fldcaption" value="pde dem cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_etapa"><phrase id="tblcaption" value="proyecto etapa"/>
+<field id="pre_cod"><phrase id="fldcaption" value="pre cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_ppt_cod"><phrase id="fldcaption" value="pre ppt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_pet_cod"><phrase id="fldcaption" value="pre pet cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fe1"><phrase id="fldcaption" value="pre fe 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fe2"><phrase id="fldcaption" value="pre fe 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fe3"><phrase id="fldcaption" value="pre fe 3"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_est"><phrase id="fldcaption" value="pre est"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_obs"><phrase id="fldcaption" value="pre obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_financiador"><phrase id="tblcaption" value="proyecto financiador"/>
+<field id="pfi_cod"><phrase id="fldcaption" value="pfi cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pfi_pro_cod"><phrase id="fldcaption" value="pfi pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pfi_fin_cod"><phrase id="fldcaption" value="pfi fin cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pfi_mon"><phrase id="fldcaption" value="pfi mon"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pfi_fti_cod"><phrase id="fldcaption" value="pfi fti cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pfi_tfi_cod"><phrase id="fldcaption" value="pfi tfi cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pfi_obs"><phrase id="fldcaption" value="pfi obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_proceso"><phrase id="tblcaption" value="proyecto proceso"/>
+<field id="ppt_cod"><phrase id="fldcaption" value="ppt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_ref"><phrase id="fldcaption" value="ppt ref"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_nom"><phrase id="fldcaption" value="ppt nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_prt_cod"><phrase id="fldcaption" value="ppt prt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_pro_cod"><phrase id="fldcaption" value="ppt pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_poa"><phrase id="fldcaption" value="ppt poa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_fe1"><phrase id="fldcaption" value="ppt fe 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_fe2"><phrase id="fldcaption" value="ppt fe 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_fe3"><phrase id="fldcaption" value="ppt fe 3"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_obs"><phrase id="fldcaption" value="ppt obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ppt_sta"><phrase id="fldcaption" value="ppt sta"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_requisito"><phrase id="tblcaption" value="proyecto requisito"/>
+<field id="prq_cod"><phrase id="fldcaption" value="prq cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prq_ppt_cod"><phrase id="fldcaption" value="prq ppt cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prq_pre_cod"><phrase id="fldcaption" value="prq pre cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prq_etr_cod"><phrase id="fldcaption" value="prq etr cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prq_fec"><phrase id="fldcaption" value="prq fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prq_cum"><phrase id="fldcaption" value="prq cum"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prq_obs"><phrase id="fldcaption" value="prq obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_responsables"><phrase id="tblcaption" value="proyecto responsables"/>
+<field id="uso_cod"><phrase id="fldcaption" value="uso cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_ofe_cod"><phrase id="fldcaption" value="uso ofe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_cor_cod"><phrase id="fldcaption" value="uso cor cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_ger_cod"><phrase id="fldcaption" value="uso ger cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_dir_cod"><phrase id="fldcaption" value="uso dir cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_pro_cod"><phrase id="fldcaption" value="uso pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_ofe_des"><phrase id="fldcaption" value="uso ofe des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_cor_des"><phrase id="fldcaption" value="uso cor des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_ger_des"><phrase id="fldcaption" value="uso ger des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uso_dir_des"><phrase id="fldcaption" value="uso dir des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_responsables_hitos"><phrase id="tblcaption" value="proyecto responsables hitos"/>
+<field id="pre_cod"><phrase id="fldcaption" value="pre cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_uso_cod"><phrase id="fldcaption" value="pre uso cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_hit_cod"><phrase id="fldcaption" value="pre hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_est"><phrase id="fldcaption" value="pre est"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fec_cor"><phrase id="fldcaption" value="pre fec cor"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fec_ger"><phrase id="fldcaption" value="pre fec ger"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fec_dir"><phrase id="fldcaption" value="pre fec dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fir_cor"><phrase id="fldcaption" value="pre fir cor"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fir_ger"><phrase id="fldcaption" value="pre fir ger"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fir_dir"><phrase id="fldcaption" value="pre fir dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_des_cor"><phrase id="fldcaption" value="pre des cor"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_des_ger"><phrase id="fldcaption" value="pre des ger"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_des_dir"><phrase id="fldcaption" value="pre des dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_cap"><phrase id="fldcaption" value="pre cap"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_uap"><phrase id="fldcaption" value="pre uap"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pre_fap"><phrase id="fldcaption" value="pre fap"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_responsables_hitos_historial"><phrase id="tblcaption" value="proyecto responsables hitos historial"/>
+<field id="phh_cod"><phrase id="fldcaption" value="phh cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_obs"><phrase id="fldcaption" value="phh obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_pre_cod"><phrase id="fldcaption" value="phh pre cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_fir_cor"><phrase id="fldcaption" value="phh fir cor"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_fir_ger"><phrase id="fldcaption" value="phh fir ger"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_fir_dir"><phrase id="fldcaption" value="phh fir dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_des_cor"><phrase id="fldcaption" value="phh des cor"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_des_ger"><phrase id="fldcaption" value="phh des ger"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_des_dir"><phrase id="fldcaption" value="phh des dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_rfh"><phrase id="fldcaption" value="phh rfh"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="phh_res"><phrase id="fldcaption" value="phh res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_tipo"><phrase id="tblcaption" value="proyecto tipo"/>
+<field id="pti_cod"><phrase id="fldcaption" value="pti cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pti_nom"><phrase id="fldcaption" value="pti nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pti_cmp_cod"><phrase id="fldcaption" value="pti cmp cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyectoactividad"><phrase id="tblcaption" value="proyectoactividad"/>
+<field id="pac_cod"><phrase id="fldcaption" value="pac cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pac_lac_cod"><phrase id="fldcaption" value="pac lac cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pac_pro_cod"><phrase id="fldcaption" value="pac pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pac_tem"><phrase id="fldcaption" value="pac tem"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pac_fec"><phrase id="fldcaption" value="pac fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pac_obs"><phrase id="fldcaption" value="pac obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pac_res"><phrase id="fldcaption" value="pac res"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pac_lug"><phrase id="fldcaption" value="pac lug"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyectobeneficiario_actividad"><phrase id="tblcaption" value="proyectobeneficiario actividad"/>
+<field id="pab_cod"><phrase id="fldcaption" value="pab cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pab_pac_cod"><phrase id="fldcaption" value="pab pac cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pab_pbe_cod"><phrase id="fldcaption" value="pab pbe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pab_hit_cod"><phrase id="fldcaption" value="pab hit cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pab_val"><phrase id="fldcaption" value="pab val"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pab_obs"><phrase id="fldcaption" value="pab obs"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="rep1_main_proyectosporprogramadepartamento"><phrase id="tblcaption" value="rep 1 main proyectosporprogramadepartamento"/>
+<field id="estado"><phrase id="fldcaption" value="estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="programa"><phrase id="fldcaption" value="programa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cbb"><phrase id="fldcaption" value="cbb"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="chu"><phrase id="fldcaption" value="chu"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tja"><phrase id="fldcaption" value="tja"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="scz"><phrase id="fldcaption" value="scz"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="oru"><phrase id="fldcaption" value="oru"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="lpz"><phrase id="fldcaption" value="lpz"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pot"><phrase id="fldcaption" value="pot"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben"><phrase id="fldcaption" value="ben"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pan"><phrase id="fldcaption" value="pan"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="comunidadxprograma"><phrase id="fldcaption" value="comunidadxprograma"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="rep1_proyectosporprogramadepartamento"><phrase id="tblcaption" value="rep 1 proyectosporprogramadepartamento"/>
+<field id="pgr_cod"><phrase id="fldcaption" value="pgr cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="programas"><phrase id="fldcaption" value="Programas"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="chu"><phrase id="fldcaption" value="CHU"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="lpz"><phrase id="fldcaption" value="LPZ"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cbb"><phrase id="fldcaption" value="CBB"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="oru"><phrase id="fldcaption" value="ORU"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pot"><phrase id="fldcaption" value="POT"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tja"><phrase id="fldcaption" value="TJA"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="scz"><phrase id="fldcaption" value="SCZ"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ben"><phrase id="fldcaption" value="BEN"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pan"><phrase id="fldcaption" value="PAN"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="estado"><phrase id="fldcaption" value="estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="rep2_comunidadesporprograma"><phrase id="tblcaption" value="rep 2 comunidadesporprograma"/>
+<field id="estado"><phrase id="fldcaption" value="estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tipo_proyecto"><phrase id="fldcaption" value="tipo proyecto"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_nom"><phrase id="fldcaption" value="dep nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_nom"><phrase id="fldcaption" value="mun nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_nom"><phrase id="fldcaption" value="com nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_id"><phrase id="fldcaption" value="pro id"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_fei_ant"><phrase id="fldcaption" value="pro fei ant"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_fei_pos"><phrase id="fldcaption" value="pro fei pos"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="programa"><phrase id="fldcaption" value="programa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="rep4_listaoferdemporregionproy"><phrase id="tblcaption" value="rep 4 listaoferdemporregionproy"/>
+<field id="componente"><phrase id="fldcaption" value="componente"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tipo_proyecto"><phrase id="fldcaption" value="tipo proyecto"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="programa"><phrase id="fldcaption" value="programa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="estado"><phrase id="fldcaption" value="estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cod_proyecto"><phrase id="fldcaption" value="cod proyecto"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="departamento"><phrase id="fldcaption" value="departamento"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="num_municipio"><phrase id="fldcaption" value="num municipio"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="num_comunidades"><phrase id="fldcaption" value="num comunidades"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="fec_ini_ant"><phrase id="fldcaption" value="fec ini ant"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="fec_fin_pos"><phrase id="fldcaption" value="fec fin pos"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="rep5_seguimientoaportes"><phrase id="tblcaption" value="rep 5 seguimientoaportes"/>
+<field id="componente"><phrase id="fldcaption" value="componente"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tipo_proyecto"><phrase id="fldcaption" value="tipo proyecto"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="programa"><phrase id="fldcaption" value="programa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="estado"><phrase id="fldcaption" value="estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="proyecto"><phrase id="fldcaption" value="proyecto"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="planificado"><phrase id="fldcaption" value="planificado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ejecutado"><phrase id="fldcaption" value="ejecutado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="porcentaje"><phrase id="fldcaption" value="porcentaje"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="fec_ini_ant"><phrase id="fldcaption" value="fec ini ant"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="fec_ini_pos"><phrase id="fldcaption" value="fec ini pos"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="rep7_participacionfinanciadores"><phrase id="tblcaption" value="rep 7 participacionfinanciadores"/>
+<field id="financiador"><phrase id="fldcaption" value="financiador"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="planificado"><phrase id="fldcaption" value="planificado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ejecutado"><phrase id="fldcaption" value="ejecutado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="porcentaje"><phrase id="fldcaption" value="porcentaje"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="rep8_resumenavanceproyecto"><phrase id="tblcaption" value="rep 8 resumenavanceproyecto"/>
+<field id="id"><phrase id="fldcaption" value="id"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="proyecto"><phrase id="fldcaption" value="proyecto"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="oferente"><phrase id="fldcaption" value="oferente"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pro_cod"><phrase id="fldcaption" value="pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="programa"><phrase id="fldcaption" value="programa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="estado"><phrase id="fldcaption" value="estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="porcfisico"><phrase id="fldcaption" value="porcfisico"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="porc_finan"><phrase id="fldcaption" value="porc finan"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="porcentaje"><phrase id="fldcaption" value="porcentaje"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="fecha_desde"><phrase id="fldcaption" value="fecha desde"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="fecha_hasta"><phrase id="fldcaption" value="fecha hasta"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_grupos"><phrase id="tblcaption" value="seg grupos"/>
+<field id="gru_cod"><phrase id="fldcaption" value="gru cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="gru_nom"><phrase id="fldcaption" value="gru nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="gru_des"><phrase id="fldcaption" value="gru des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_log"><phrase id="tblcaption" value="seg log"/>
+<field id="log_cod"><phrase id="fldcaption" value="log cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="log_fec"><phrase id="fldcaption" value="log fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="log_hor"><phrase id="fldcaption" value="log hor"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="log_usu_cod"><phrase id="fldcaption" value="log usu cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="log_ipu"><phrase id="fldcaption" value="log ipu"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_objetos"><phrase id="tblcaption" value="seg objetos"/>
+<field id="obj_tio_cod"><phrase id="fldcaption" value="obj tio cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_cod"><phrase id="fldcaption" value="obj cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_nom"><phrase id="fldcaption" value="obj nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="obj_des"><phrase id="fldcaption" value="obj des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_opciones"><phrase id="tblcaption" value="seg opciones"/>
+<field id="opc_obj_cod"><phrase id="fldcaption" value="opc obj cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="opc_tio_cod"><phrase id="fldcaption" value="opc tio cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="opc_cod"><phrase id="fldcaption" value="opc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="opc_nom"><phrase id="fldcaption" value="opc nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="opc_des"><phrase id="fldcaption" value="opc des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_privilegios_grupo"><phrase id="tblcaption" value="seg privilegios grupo"/>
+<field id="plp_gru_cod"><phrase id="fldcaption" value="plp gru cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_tio_cod"><phrase id="fldcaption" value="plp tio cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_obj_cod"><phrase id="fldcaption" value="plp obj cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_opc_cod"><phrase id="fldcaption" value="plp opc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="plp_pri"><phrase id="fldcaption" value="plp pri"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_privilegios_individuales"><phrase id="tblcaption" value="seg privilegios individuales"/>
+<field id="pri_usu_cod"><phrase id="fldcaption" value="pri usu cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pri_tio_cod"><phrase id="fldcaption" value="pri tio cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pri_obj_cod"><phrase id="fldcaption" value="pri obj cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pri_opc_cod"><phrase id="fldcaption" value="pri opc cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pri_pri"><phrase id="fldcaption" value="pri pri"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_tipos_objetos"><phrase id="tblcaption" value="seg tipos objetos"/>
+<field id="tio_cod"><phrase id="fldcaption" value="tio cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tio_nom"><phrase id="fldcaption" value="tio nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tio_des"><phrase id="fldcaption" value="tio des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_usuarios"><phrase id="tblcaption" value="seg usuarios"/>
+<field id="usu_cod"><phrase id="fldcaption" value="usu cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_log"><phrase id="fldcaption" value="usu log"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_pas"><phrase id="fldcaption" value="usu pas"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_nom"><phrase id="fldcaption" value="usu nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_app"><phrase id="fldcaption" value="usu app"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_apm"><phrase id="fldcaption" value="usu apm"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_fen"><phrase id="fldcaption" value="usu fen"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_dir"><phrase id="fldcaption" value="usu dir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_tel"><phrase id="fldcaption" value="usu tel"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_cel"><phrase id="fldcaption" value="usu cel"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_mai"><phrase id="fldcaption" value="usu mai"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_cpa"><phrase id="fldcaption" value="usu cpa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_est"><phrase id="fldcaption" value="usu est"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_cca"><phrase id="fldcaption" value="usu cca"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_fec"><phrase id="fldcaption" value="usu fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_fe1"><phrase id="fldcaption" value="usu fe 1"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_fe2"><phrase id="fldcaption" value="usu fe 2"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_per"><phrase id="fldcaption" value="usu per"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_fei"><phrase id="fldcaption" value="usu fei"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_fep"><phrase id="fldcaption" value="usu fep"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usu_fir"><phrase id="fldcaption" value="usu fir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_usuarios_grupos"><phrase id="tblcaption" value="seg usuarios grupos"/>
+<field id="usg_usu_cod"><phrase id="fldcaption" value="usg usu cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="usg_gru_cod"><phrase id="fldcaption" value="usg gru cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="solonombrecontactos"><phrase id="tblcaption" value="solonombrecontactos"/>
+<phrase id="tblpagecaption1" value=""/>
+<field id="cpe_cod"><phrase id="fldcaption" value="cpe cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="contacto"><phrase id="fldcaption" value="contacto"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="subestado"><phrase id="tblcaption" value="subestado"/>
+<field id="sub_cod"><phrase id="fldcaption" value="sub cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="sub_sta"><phrase id="fldcaption" value="sub sta"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="sub_nom"><phrase id="fldcaption" value="sub nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="tipo_financiador"><phrase id="tblcaption" value="tipo financiador"/>
+<field id="tipo_financiador"><phrase id="fldcaption" value="tipo financiador"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="controlable"><phrase id="fldcaption" value="controlable"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="transaccion_contable"><phrase id="tblcaption" value="transaccion contable"/>
+<field id="tra_cod"><phrase id="fldcaption" value="tra cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_cat"><phrase id="fldcaption" value="tra cat"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_col"><phrase id="fldcaption" value="tra col"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_fon"><phrase id="fldcaption" value="tra fon"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_tip"><phrase id="fldcaption" value="tra tip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_num"><phrase id="fldcaption" value="tra num"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_fec"><phrase id="fldcaption" value="tra fec"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_mon"><phrase id="fldcaption" value="tra mon"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_tca"><phrase id="fldcaption" value="tra tca"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_glosa"><phrase id="fldcaption" value="tra glosa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_del"><phrase id="fldcaption" value="tra del"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="tra_est"><phrase id="fldcaption" value="tra est"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="unidad"><phrase id="tblcaption" value="unidad"/>
+<field id="uni_cod"><phrase id="fldcaption" value="uni cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uni_nom"><phrase id="fldcaption" value="uni nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uni_abr"><phrase id="fldcaption" value="uni abr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+</project>
+</ew-language>

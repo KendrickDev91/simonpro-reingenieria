@@ -1,0 +1,1549 @@
+﻿<?xml version="1.0" standalone="yes"?>
+<ew-language date="2011/2/15" version="7.0.1" id="en" name="English" desc="English" author="e.World Technology Ltd.">
+	<global>
+				<phrase id="actiondeleted" value="Borrado"/>
+
+		<phrase id="actioninserted" value="Insertado"/>
+
+		<phrase id="actioninsertedgridadd" value="Insertado (Grid-A&amp;ntilde;adir)"/>
+
+		<phrase id="actionupdated" value="Actualizado"/>
+
+		<phrase id="actionupdatedgridedit" value="Actualizado (Grid-Editar)"/>
+
+		<phrase id="actionupdatedmultiupdate" value="Actualizado (Multi-Actualizaci&amp;oacute;n)"/>
+
+		<phrase id="activateaccount" value="Tu cuenta est&amp;aacute; activada"/>
+
+		<phrase id="activatefailed" value="La activaci&amp;oacute;n fall&amp;oacute;"/>
+
+		<phrase id="add" value="A&amp;ntilde;adir a"/>
+
+		<phrase id="addbtn" value="A&amp;ntilde;adir"/>
+
+		<phrase id="addlink" value="A&amp;ntilde;adir"/>
+
+		<phrase id="addsuccess" value="A&amp;ntilde;adir satisfactoriamente"/>
+
+		<phrase id="advancedsearch" value="Advanced Search"/>
+
+		<phrase id="allrecords" value="Todos"/>
+
+		<phrase id="allword" value="Todas las palabras"/>
+
+		<phrase id="alwaysask" value="Siempre pedir nombre usuario y contrase&amp;ntilde;a"/>
+
+		<phrase id="anyword" value="Cualquier palabra"/>
+
+		<phrase id="audittrailautologin" value="autoconexi&amp;oacute;n"/>
+
+		<phrase id="audittrailfailedattempt" value="Intento fallado: %n"/>
+
+		<phrase id="audittrailuserloggedin" value="Usuario ya contectado"/>
+
+		<phrase id="audittrailpasswordexpired" value="contrase&amp;ntilde;a expirada"/>
+
+		<phrase id="audittraillogin" value="conexi&amp;oacute;n"/>
+
+		<phrase id="audittraillogout" value="descinexi&amp;oacute;n"/>
+
+		<phrase id="autologin" value="Auto conectarme hasta que me desconecte expl&amp;iacute;citamente"/>
+
+		<phrase id="average" value="Media"/>
+
+		<phrase id="backtolist" value="Volver al Listado"/>
+
+		<phrase id="backtologin" value="Volver a p&amp;aacute;gina de conexi&amp;oacute;n"/>
+
+		<phrase id="backtomasterpage" value="Volver a p&amp;aacute;gina maestra"/>
+
+		<phrase id="batchdeletebegin" value="*** Comienza borrado Batch ***"/>
+
+		<phrase id="batchdeleterollback" value="*** Cancelaci&amp;oacute;n borrado Batch ***"/>
+
+		<phrase id="batchdeletesuccess" value="*** Borrado Batch satisfactoria ***"/>
+
+		<phrase id="batchinsertbegin" value="*** Comienza inserci&amp;oacute;n Batch ***"/>
+
+		<phrase id="batchinsertrollback" value="*** Cancelaci&amp;oacute;n inserci&amp;oacute;n Batch ***"/>
+
+		<phrase id="batchinsertsuccess" value="*** Inserci&amp;oacute;n Batch satisfactoria ***"/>
+
+		<phrase id="batchupdatebegin" value="*** Comienza actualizaci&amp;oacute;n Batch ***"/>
+
+		<phrase id="batchupdaterollback" value="*** Cancelaci&amp;oacute;n actualizaci&amp;oacute;n Batch ***"/>
+
+		<phrase id="batchupdatesuccess" value="*** Actualizaci&amp;oacute;n Batch satisfactoria ***"/>
+
+		<phrase id="cancelbtn" value="Cancelar"/>
+
+		<phrase id="cancellink" value="Cancelar"/>
+
+		<phrase id="changepwd" value="Cambiar Contrase&amp;ntilde;a"/>
+
+		<phrase id="changepwdpage" value="P&amp;aacute;gina Cambio Contrase&amp;ntilde;a"/>
+
+		<phrase id="changepwdbtn" value="Cambiar Contrase&amp;ntilde;a"/>
+
+		<phrase id="confirm" value="Confirmar"/>
+
+		<phrase id="confirmbtn" value="Confirmar"/>
+
+		<phrase id="confirmpassword" value="Confirmar Contrase&amp;ntilde;a"/>
+
+		<phrase id="conflictcancellink" value="Cancelar"/>
+
+		<phrase id="copylink" value="Copiar"/>
+
+		<phrase id="count" value="Contar"/>
+
+		<phrase id="customview" value="VISTA PERSONALIZADA"/>
+
+		<phrase id="delete" value="Borrar Desde"/>
+
+		<phrase id="deletebtn" value="Confirmar Borrado"/>
+
+		<phrase id="deletecancelled" value="Borrado cancelado"/>
+
+		<phrase id="deleteconfirmmsg" value="¿Qui&amp;eacute;res borrar este registro?" client="1"/>
+
+		<phrase id="deletelink" value="Borrar"/>
+
+		<phrase id="deletemulticonfirmmsg" value="¿Qui&amp;eacute;res borrar los registros seleccionados?" client="1"/>
+
+		<phrase id="deleteselectedlink" value="Borrar Registros Seleccionados"/>
+
+		<phrase id="deletesuccess" value="Borrado satisfactorio"/>
+
+		<phrase id="detaillink" value=""/>
+
+		<phrase id="detailcount" value="(%c)"/>
+
+		<phrase id="dupindex" value="Valor duplicado '%v' para &amp;iacute;ndice unitario '%f'"/>
+
+		<phrase id="dupkey" value="Clave primera duplicada: '%f'"/>
+
+		<phrase id="edit" value="Editar"/>
+
+		<phrase id="editbtn" value="Editar"/>
+
+		<phrase id="editlink" value="Editar"/>
+
+		<phrase id="enternewpassword" value="Por favor, introduzca nueva contrase&amp;ntilde;a" client="1"/>
+
+		<phrase id="enteroldpassword" value="Por favor, introduzca antigua contrase&amp;ntilde;a" client="1"/>
+
+		<phrase id="enterpassword" value="Por favor, introduzca contrase&amp;ntilde;a" client="1"/>
+
+		<phrase id="enterpwd" value="Por favor, introduzca contrase&amp;ntilde;a" client="1"/>
+
+		<phrase id="enterrequiredfield" value="Por favor, introduzca campo requerido" client="1"/>
+
+		<phrase id="entersearchcriteria" value="Por favor, introduzca criterio de b&amp;uacute;squeda"/>
+
+		<phrase id="enterusername" value="Por favor, introduzca nombre de usuario" client="1"/>
+
+		<phrase id="entervalidatecode" value="Por favor, introduzca el c&amp;oacute;digo de validaci&amp;oacute;n mostrado" client="1"/>
+
+		<phrase id="entersenderemail" value="Por favor, introduzca el email del remitente" client="1"/>
+
+		<phrase id="enterpropersenderemail" value="Excedido m&amp;aacute;ximo n&amp;uacute;mero de remitentes o direcci&amp;oacute;n de email incorrecta" client="1"/>
+
+		<phrase id="enterrecipientemail" value="Por favor, introduzca email de destinatario" client="1"/>
+
+		<phrase id="enterproperrecipientemail" value="Excedidio m&amp;aacute;ximo n&amp;uacute;mero de destinatarios o direcci&amp;oacute;n de email incorrecta" client="1"/>
+
+		<phrase id="enterproperccemail" value="Excedido m&amp;aacute;ximo n&amp;uacute;mero de cc emails o direcci&amp;oacute;n de email incorrecta" client="1"/>
+
+		<phrase id="enterproperbccemail" value="Excedido m&amp;aacute;ximo n&amp;uacute;mero de bcc emails o direcci&amp;oacute;n de email incorrecta" client="1"/>
+
+		<phrase id="entersubject" value="Por favor, introduzca asunto" client="1"/>
+
+		<phrase id="emailformsender" value="De"/>
+
+		<phrase id="emailformrecipient" value="A"/>
+
+		<phrase id="emailformcc" value="Cc"/>
+
+		<phrase id="emailformbcc" value="Bcc"/>
+
+		<phrase id="emailformsubject" value="Asunto"/>
+
+		<phrase id="emailformmessage" value="Mensaje"/>
+
+		<phrase id="emailformcontenttype" value="Enviar como"/>
+
+		<phrase id="emailformcontenttypeurl" value="URL"/>
+
+		<phrase id="emailformcontenttypehtml" value="HTML"/>
+
+		<phrase id="enteruid" value="Por favor, introduzca ID de usuario" client="1"/>
+
+		<phrase id="entervalidemail" value="¡Por favor, introduzca un email v&amp;aacute;lido!" client="1"/>
+
+		<phrase id="exactphrase" value="Frase exacta"/>
+
+		<phrase id="exceedmaxretry" value="Superado n&amp;uacute;mero m&amp;aacute;ximo de intentos de acceso. La cuenta est&amp;aacute; bloqueada. Por favor int&amp;eacute;ntalo de nuevo en %t minutos"/>
+
+		<phrase id="exceedmaxemailexport" value="Superado n&amp;uacute;mero m&amp;aacute;ximo de exportaciones de email. Por favor int&amp;eacute;ntalo de nuevo m&amp;aacute;s tarde"/>
+
+		<phrase id="exporttocsv" value="Exportar a CSV"/>
+
+		<phrase id="exporttoemail" value="Email" client="1"/>
+
+		<phrase id="exporttoexcel" value="Exportar a Excel"/>
+
+		<phrase id="exporttohtml" value="Exportar a HTML"/>
+
+		<phrase id="exporttoword" value="Exportar a Word"/>
+
+		<phrase id="exporttoxml" value="Exportar a XML"/>
+
+		<phrase id="failedtosendmail" value="Error al enviar correo. "/>
+
+		<phrase id="fieldname" value="Campo Nombre"/>
+
+		<phrase id="fieldrequiredindicator" value="&lt;span class=&quot;ewRequired&quot;&gt;&amp;nbsp;*&lt;/span&gt;"/>
+
+		<phrase id="overwritebtn" value="Sobreescribir"/>
+
+		<phrase id="overwritelink" value="Sobreescribir"/>
+
+		<phrase id="forgotpwd" value="Contrase&amp;ntilde;a Olvidada"/>
+
+		<phrase id="goback" value="Volver"/>
+
+		<phrase id="gridaddlink" value="A&amp;ntilde;adir Grid"/>
+
+		<phrase id="gridcancellink" value="Cancelar"/>
+
+		<phrase id="grideditlink" value="Edici&amp;oacute;n Grid"/>
+
+		<phrase id="gridinsertlink" value="Insertar"/>
+
+		<phrase id="gridsavelink" value="Guardar"/>
+
+		<phrase id="hidehighlight" value="Ocultar iluminados" client="1"/>
+
+		<phrase id="incorrectcreditcard" value="N&amp;uacute;mero de tarjeta de cr&amp;eacute;dito incorrecto"/>
+
+		<phrase id="incorrectdateymd" value="Fecha incorrecta, formato = yyyy%smm%sdd"/>
+
+		<phrase id="incorrectdatemdy" value="Fecha incorrecta, formato = mm%sdd%syyyy"/>
+
+		<phrase id="incorrectdatedmy" value="Fecha incorrecta, formato = dd%smm%syyyy"/>
+
+		<phrase id="incorrectemail" value="Email incorrecto" client="1"/>
+
+		<phrase id="incorrectfield" value="Campo incorrect" client="1"/>
+
+		<phrase id="incorrectfloat" value="N&amp;uacute;mero en coma flotante incorrecto" client="1"/>
+
+		<phrase id="incorrectguid" value="GUID incorrecto" client="1"/>
+
+		<phrase id="incorrectinteger" value="N&amp;uacute;mero entero incorrecto" client="1"/>
+
+		<phrase id="incorrectphone" value="N&amp;uacute;mero de tel&amp;eacute;fono incorrecto" client="1"/>
+
+		<phrase id="incorrectregexp" value="No coincide expresi&amp;oacute;n regular" client="1"/>
+
+		<phrase id="incorrectrange" value="N&amp;uacute;mero debe estar entre %1 y %2" client="1"/>
+
+		<phrase id="incorrectssn" value="N&amp;uacute;mero de seguridad social incorrecto" client="1"/>
+
+		<phrase id="incorrecttime" value="Hora incorrecta (hh:mm:ss)" client="1"/>
+
+		<phrase id="incorrectzip" value="C&amp;oacute;digo Postal incorrecto" client="1"/>
+
+		<phrase id="inlineaddlink" value="A&amp;ntilde;adir en l&amp;iacute;nea"/>
+
+		<phrase id="inlinecopylink" value="Copiar en l&amp;iacute;nea"/>
+
+		<phrase id="inlineeditlink" value="Editar en l&amp;iacute;nea"/>
+
+		<phrase id="insertcancelled" value="Inserci&amp;oacute;n cancelada"/>
+
+		<phrase id="insertfailed" value="Fallo en inserci&amp;oacute;n"/>
+
+		<phrase id="insertlink" value="Insertar"/>
+
+		<phrase id="insertsuccess" value="Inserci&amp;oacute;n con &amp;eacute;xito"/>
+
+		<phrase id="invalidemail" value="Email incorrecto"/>
+
+		<phrase id="invalidfield" value="Campo incorrecto"/>
+
+		<phrase id="invalidkeyvalue" value="Valor clave incorrecto"/>
+
+		<phrase id="invalidrecord" value="¡Registro incorrecto! La clave es nula" client="1"/>
+
+		<phrase id="invalidparameter" value="Par&amp;aacute;metro incorrecto"/>
+
+		<phrase id="invalidpassword" value="Contrase&amp;ntilde;a incorrecta"/>
+
+		<phrase id="invaliduidpwd" value="ID de usuario o contrase&amp;ntilde;a incorrecta"/>
+
+		<phrase id="keep" value="Mantener"/>
+
+		<phrase id="language" value="Idioma"/>
+
+		<phrase id="loading" value="Cargando..." client="1"/>
+
+		<phrase id="login" value="Conexi&amp;oacute;n"/>
+
+		<phrase id="logincancelled" value="Conexi&amp;oacute;n cancelada"/>
+
+		<phrase id="loginpage" value="P&amp;aacute;gina de Conexi&amp;oacute;n"/>
+
+		<phrase id="logout" value="Desconexi&amp;oacute;n"/>
+
+		<phrase id="masterrecord" value="Registro Maestro: "/>
+
+		<phrase id="maxfilesize" value="Tama&amp;ntilde;o M&amp;aacute;x. archivo (%s bytes) sobrepasado."/>
+
+		<phrase id="mismatchpassword" value="Contrase&amp;ntilde;a no coincidente" client="1"/>
+
+		<phrase id="missinglookuptablename" value="Falta nombre de tabla de b&amp;uacute;squeda"/>
+
+		<phrase id="missingdisplayfieldname" value="Falta nombre de campo a mostrar"/>
+
+		<phrase id="missingdisplayfieldvalue" value="Falta valor de campo a mostrar"/>
+
+		<phrase id="missinguserlevelid" value="Falta ID Nivel Usuario"/>
+
+		<phrase id="missinguserlevelname" value="Falta nombre Nivel Usuario"/>
+
+		<phrase id="new" value="Nuevo"/>
+
+		<phrase id="newpassword" value="Nueva Contrase&amp;ntilde;a"/>
+
+		<phrase id="newvalue" value="Nuevo Valor"/>
+
+		<phrase id="next" value="Siguiente"/>
+
+		<phrase id="noaddrecord" value="No hay registros a a&amp;ntilde;adir" client="1"/>
+
+		<phrase id="nofieldselected" value="No hay campo seleccionado para actualizar" client="1"/>
+
+		<phrase id="nopermission" value="No tienes el permiso suficiente para ver la p&amp;aacute;gina"/>
+
+		<phrase id="norecord" value="No se han encontrado registros"/>
+
+		<phrase id="norecordforkey" value="No se han encontrado registros para la clave = "/>
+
+		<phrase id="norecordselected" value="No hay registros seleccionados" client="1"/>
+
+		<phrase id="notablegenerated" value="No hay tablas generadas"/>
+
+		<phrase id="of" value="de"/>
+
+		<phrase id="old" value="Antiguo"/>
+
+		<phrase id="oldpassword" value="Contrase&amp;ntilde;a Antigua"/>
+
+		<phrase id="optionalreadyexist" value="Opci&amp;oacute;n ya existe"/>
+
+		<phrase id="page" value="P&amp;aacute;gina"/>
+
+		<phrase id="pagerfirst" value="Primera"/>
+
+		<phrase id="pagerlast" value="&amp;Uacute;ltima"/>
+
+		<phrase id="pagernext" value="Siguiente"/>
+
+		<phrase id="pagerprevious" value="Anterior"/>
+
+		<phrase id="password" value="Contrase&amp;ntilde;a"/>
+
+		<phrase id="passwordrequest" value="Petici&amp;oacute;n Contrase&amp;ntilde;a"/>
+
+		<phrase id="passwordchanged" value="Contrase&amp;ntilde;a Cambiada"/>
+
+		<phrase id="passwordexpired" value="Contrase&amp;ntilde;a Caducada. Por favor cambie la contrase&amp;ntilde;a."/>
+
+		<phrase id="permission" value="Permiso"/>
+
+		<phrase id="permissionaddcopy" value="A&amp;ntilde;adir/Copiar"/>
+
+		<phrase id="permissiondelete" value="Borrar"/>
+
+		<phrase id="permissionedit" value="Editar"/>
+
+		<phrase id="permissionlistsearchview" value="Listar/Buscar/Ver"/>
+
+		<phrase id="permissionlist" value="Listar"/>
+
+		<phrase id="permissionsearch" value="Buscar"/>
+
+		<phrase id="permissionview" value="Ver"/>
+
+		<phrase id="pickdate" value="Elije una fecha"/>
+
+		<phrase id="pleaseselect" value="Por favor selecciona"/>
+
+		<phrase id="primarykeyunspecified" value="Clave primera sin especificar"/>
+
+		<phrase id="printerfriendly" value="F&amp;aacute;cil Impresi&amp;oacute;n"/>
+
+		<phrase id="prev" value="Ant"/>
+
+		<phrase id="pwdemailsent" value="Contrase&amp;ntilde;a enviada a tu email"/>
+
+		<phrase id="quicksearch" value="B&amp;uacute;squeda R&amp;aacute;pida"/>
+
+		<phrase id="quicksearchbtn" value="Buscar (*)"/>
+
+		<phrase id="record" value="Registros"/>
+
+		<phrase id="recordchangedbyotheruser" value="Los datos han sido cambiados por otro usuario. Haz clic en [Recargar] para recuperar los datos cambiados (tus datos en el formulario ser&amp;aacute;n sobreescritos) o haz clic en [Sobreescribir] para sobreescribir los datos cambiados."/>
+
+		<phrase id="recorddeleted" value="registro(s) borrado(s)"/>
+
+		<phrase id="recordinserted" value="registro(s) insertado(s)"/>
+
+		<phrase id="recordupdated" value="registro(s) actualizado(s)"/>
+
+		<phrase id="recordsperpage" value="Tama&amp;ntilde;o de P&amp;aacute;gina"/>
+
+		<phrase id="register" value="Registrar"/>
+
+		<phrase id="registerbtn" value="Registrar"/>
+
+		<phrase id="registersuccess" value="Registro satisfactorio"/>
+
+		<phrase id="registersuccessactivate" value="Registro satisfactorio. Se te ha enviado un correo a tu email. Por favor, haz clic en el enlace el email para activar tu cuenta."/>
+
+		<phrase id="registerpage" value="P&amp;aacute;gina de registro"/>
+
+		<phrase id="reloadbtn" value="Recargar"/>
+
+		<phrase id="reloadlink" value="Recargar"/>
+
+		<phrase id="rememberme" value="Recordarme"/>
+
+		<phrase id="remove" value="Eliminar"/>
+
+		<phrase id="replace" value="Reemplazar"/>
+
+		<phrase id="report" value="Reportar"/>
+
+		<phrase id="requestpwdpage" value="Pedir P&amp;aacute;gina de Contrase&amp;ntilde;a"/>
+
+		<phrase id="reset" value="Reset"/>
+
+		<phrase id="resetsearch" value="Reset criterio de b&amp;uacute;squeda"/>
+
+		<phrase id="rptavg" value="Media"/>
+
+		<phrase id="rptdtlrec" value="Registros de Detalle"/>
+
+		<phrase id="rptgrandtotal" value="Gran Total"/>
+
+		<phrase id="rptmax" value="M&amp;aacute;ximo"/>
+
+		<phrase id="rptmin" value="M&amp;iacute;nimo"/>
+
+		<phrase id="rptsum" value="Suma"/>
+
+		<phrase id="rptsumhead" value="Resumen para"/>
+
+		<phrase id="saveusername" value="Guardar mi nombre de usuario"/>
+
+		<phrase id="search" value="Buscar"/>
+
+		<phrase id="sendemailbtn" value="Enviar"/>
+
+		<phrase id="sendemailsuccess" value="Email enviado satisfactoriamente" client="1"/>
+
+		<phrase id="sendpwd" value="Enviar Contrase&amp;ntilde;a"/>
+
+		<phrase id="showall" value="Mostrar todo"/>
+
+		<phrase id="showhighlight" value="Mostrar seleccionados" client="1"/>
+
+		<phrase id="srchlegend" value="&amp;nbsp;(*)"/>
+
+		<phrase id="table" value="TABLA"/>
+
+		<phrase id="tbltypetable" value="Tabla: "/>
+
+		<phrase id="tbltypeview" value="Vista: "/>
+
+		<phrase id="tbltypecustomview" value="Vista Personalizada: "/>
+
+		<phrase id="tbltypereport" value="Reporte: "/>
+
+		<phrase id="to" value="a"/>
+
+		<phrase id="total" value="Total"/>
+
+		<phrase id="unauthorizeduserid" value="El usuario actual (%c) no est&amp;aacute; autorizado para asignar el ID de usuario (%u)."/>
+
+		<phrase id="unauthorizedparentuserid" value="El usuario actual (%c) no est&amp;aacute; autorizado para asignar el ID de usuario padre (%p)."/>
+
+		<phrase id="unauthorizedmasteruserid" value="El usuario actual (%c) no est&amp;aacute; autorizado para insertar el registro. Filtro Maestro: %f"/>
+
+		<phrase id="unmatchedvalue" value="&lt;img src=&quot;images/alert-small.gif&quot; alt=&quot;Valor no existe&quot; width=&quot;16&quot; height=&quot;16&quot; border=&quot;0&quot;&gt;"/>
+
+		<phrase id="update" value="Actualizar"/>
+
+		<phrase id="updatebtn" value="Actualizar"/>
+
+		<phrase id="updatecancelled" value="Actualizaci&amp;oacute;n cancelada"/>
+
+		<phrase id="updatefailed" value="Actualizaci&amp;oacute;n fallida"/>
+
+		<phrase id="updatelink" value="Actualizar"/>
+
+		<phrase id="updateselectedlink" value="Actualizar Registros Seleccionados"/>
+
+		<phrase id="updatesuccess" value="Actualizaci&amp;oacute;n satisfactoria"/>
+
+		<phrase id="updatevalue" value="Actualizar"/>
+
+		<phrase id="useremail" value="Email usuario"/>
+
+		<phrase id="userexists" value="User existente"/>
+
+		<phrase id="userlevel" value="Nivel Usuario: "/>
+
+		<phrase id="userleveladministratorname" value="El nombre de nivel de usuario para el nivel de usuario -1 debe ser 'Administrator'" client="1"/>
+
+		<phrase id="userlevelpermission" value="Permisos de Nivel de Usuario"/>
+
+		<phrase id="userlevelidinteger" value="La ID de Nivel de Usuario debe ser un n&amp;uacute;mero entero" client="1"/>
+
+		<phrase id="userleveldefaultname" value="El nombre de Nivel de Usuario para el nivel de usuario 0 debe ser 'Default'" client="1"/>
+
+		<phrase id="userlevelidincorrect" value="La ID de Nivel de Usuario definida por el usuario debe ser mayor que 0" client="1"/>
+
+		<phrase id="userlevelnameincorrect" value="El nombre de Nivel de Usuario definido opr el usuario no puede ser 'Administrator' o 'Default'" client="1"/>
+
+		<phrase id="userloggedin" value="¡El usuario '%u' ya est&amp;aacute; conectado!"/>
+
+		<phrase id="username" value="Nombre de Usuario"/>
+
+		<phrase id="userprofilecorrupted" value="El perfil de usuario est&amp;aacute; corrupto. Por favor descon&amp;eacute;ctate y vu&amp;eacute;lvete a conectar"/>
+
+		<phrase id="view" value="Ver"/>
+
+		<phrase id="viewlink" value="Ver"/>
+
+		<phrase id="viewpageaddlink" value="A&amp;ntilde;adir"/>
+
+		<phrase id="viewpagecopylink" value="Copiar"/>
+
+		<phrase id="viewpagedeletelink" value="Borrar"/>
+
+		<phrase id="viewpagedetaillink" value=""/>
+
+		<phrase id="viewpageeditlink" value="Editar"/>
+
+		<phrase id="wrongfiletype" value="Tipo de fichero no permitido." client="1"/>
+
+		<phrase id="tableorview" value="Tablas/Vistas"/>
+
+		<phrase id="=" value="="/>
+
+		<phrase id="&lt;&gt;" value="&lt;&gt;"/>
+
+		<phrase id="&lt;" value="&lt;"/>
+
+		<phrase id="&lt;=" value="&lt;="/>
+
+		<phrase id="&gt;" value="&gt;"/>
+
+		<phrase id="&gt;=" value="&gt;="/>
+
+		<phrase id="like" value="contiene"/>
+
+		<phrase id="not like" value="no contiene"/>
+
+		<phrase id="starts with" value="comienza con"/>
+
+		<phrase id="between" value="entre"/>
+
+		<phrase id="and" value="y"/>
+
+		<phrase id="or" value="o"/>
+	</global>
+	<project><phrase id="bodytitle" value=""/>
+<phrase id="footertext" value="&amp;copy;2010 e.World Technology Ltd. All rights reserved."/>
+<menu id="1"><phrase id="menutext" value="componentes"/>
+</menu>
+<menu id="2"><phrase id="menutext" value="componente"/>
+</menu>
+<menu id="3"><phrase id="menutext" value="proyecto tipo"/>
+</menu>
+<menu id="4"><phrase id="menutext" value="subestado"/>
+</menu>
+<menu id="5"><phrase id="menutext" value="area tematica"/>
+</menu>
+<menu id="6"><phrase id="menutext" value="indicador"/>
+</menu>
+<menu id="7"><phrase id="menutext" value="programa"/>
+</menu>
+<menu id="8"><phrase id="menutext" value="cadena"/>
+</menu>
+<menu id="9"><phrase id="menutext" value="departamento"/>
+</menu>
+<menu id="10"><phrase id="menutext" value="pais"/>
+</menu>
+<menu id="11"><phrase id="menutext" value="unidad"/>
+</menu>
+<menu id="12"><phrase id="menutext" value="provincia"/>
+</menu>
+<menu id="13"><phrase id="menutext" value="municipio"/>
+</menu>
+<menu id="14"><phrase id="menutext" value="comunidad"/>
+</menu>
+<menu id="15"><phrase id="menutext" value="proceso tipo"/>
+</menu>
+<menu id="16"><phrase id="menutext" value="proceso etapa"/>
+</menu>
+<menu id="17"><phrase id="menutext" value="etapa requisitos"/>
+</menu>
+<menu id="18"><phrase id="menutext" value="contacto area"/>
+</menu>
+<menu id="19"><phrase id="menutext" value="contacto subarea"/>
+</menu>
+<menu id="20"><phrase id="menutext" value="contacto categoria"/>
+</menu>
+<menu id="21"><phrase id="menutext" value="contacto subcategoria"/>
+</menu>
+<menu id="22"><phrase id="menutext" value="financiamiento tipo"/>
+</menu>
+<menu id="23"><phrase id="menutext" value="tipo financiador"/>
+</menu>
+<menu id="24"><phrase id="menutext" value="proyecto ciclo"/>
+</menu>
+<menu id="25"><phrase id="menutext" value="beneficio tipo"/>
+</menu>
+<menu id="26"><phrase id="menutext" value="beneficiario tipo"/>
+</menu>
+<menu id="27"><phrase id="menutext" value="evento tipo"/>
+</menu>
+<table id="actividades"><phrase id="tblcaption" value=""/>
+</table>
+<table id="alerta"><phrase id="tblcaption" value=""/>
+</table>
+<table id="alerta_config"><phrase id="tblcaption" value=""/>
+</table>
+<table id="aporte"><phrase id="tblcaption" value=""/>
+</table>
+<table id="area_tematica"><phrase id="tblcaption" value="Area Tematica"/>
+<field id="ate_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ate_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ate_des"><phrase id="fldcaption" value="Descripcion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="beneficiario"><phrase id="tblcaption" value=""/>
+</table>
+<table id="beneficiario_historial"><phrase id="tblcaption" value=""/>
+</table>
+<table id="beneficiario_tipo"><phrase id="tblcaption" value="Tipo beneficiario"/>
+<field id="bet_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bet_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="beneficiarios_esperados"><phrase id="tblcaption" value=""/>
+</table>
+<table id="beneficio_tipo"><phrase id="tblcaption" value="Tipo de Beneficio"/>
+<field id="bti_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bti_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bti_des"><phrase id="fldcaption" value="Descripcion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bti_obs"><phrase id="fldcaption" value="Observacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="bti_uni_cod"><phrase id="fldcaption" value="Unidad"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="cadena"><phrase id="tblcaption" value="Cadena"/>
+<field id="cad_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cd_pgr_cod"><phrase id="fldcaption" value="Programa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cad_nom"><phrase id="fldcaption" value="Cadena"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="componente"><phrase id="tblcaption" value="Componente"/>
+<field id="cmp_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_obs"><phrase id="fldcaption" value="Observacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_ipe_cod"><phrase id="fldcaption" value="Periodicidad"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_fin"><phrase id="fldcaption" value="Fecha inicio"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cmp_ffi"><phrase id="fldcaption" value="Fecha concluci&amp;oacute;n"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="componentes"><phrase id="tblcaption" value="componentes"/>
+<field id="com_cod"><phrase id="fldcaption" value="com cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_pro_cod"><phrase id="fldcaption" value="com pro cod"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_nom"><phrase id="fldcaption" value="com nom"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_des"><phrase id="fldcaption" value="com des"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_fip"><phrase id="fldcaption" value="com fip"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_ffp"><phrase id="fldcaption" value="com ffp"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_por"><phrase id="fldcaption" value="com por"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_cro_por"><phrase id="fldcaption" value="com cro por"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_fir"><phrase id="fldcaption" value="com fir"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_ffr"><phrase id="fldcaption" value="com ffr"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_ord"><phrase id="fldcaption" value="com ord"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="comunidad"><phrase id="tblcaption" value="Comunidad"/>
+<field id="com_dep_cod"><phrase id="fldcaption" value="Departamento"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_prv_cod"><phrase id="fldcaption" value="Provincia"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_mun_cod"><phrase id="fldcaption" value="Municipio"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_cor"><phrase id="fldcaption" value="com cor"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_nom"><phrase id="fldcaption" value="Comunidad"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_clo"><phrase id="fldcaption" value="com clo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_pob"><phrase id="fldcaption" value="Poblacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_hom"><phrase id="fldcaption" value="CantHombres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_muj"><phrase id="fldcaption" value="CantMujeres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="com_viv"><phrase id="fldcaption" value="CantViviendas"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="comunidades_programa_vista"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contact_area_subarea"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contact_area_subarea_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contact_categorie"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contact_categorie_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contact_subcategorie"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contact_subcategorie_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contacto"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contacto_area"><phrase id="tblcaption" value="contacto area"/>
+<field id="car_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="car_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="car_des"><phrase id="fldcaption" value="Descripcion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_area_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contacto_categoria"><phrase id="tblcaption" value="contacto categoria"/>
+<field id="cca_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cca_nom"><phrase id="fldcaption" value="Categoria"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="cca_des"><phrase id="fldcaption" value="Descripcion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_categoria_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contacto_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contacto_persona"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contacto_persona_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contacto_subarea"><phrase id="tblcaption" value="contacto subarea"/>
+<field id="csa_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_car_cod"><phrase id="fldcaption" value="Area"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_nom"><phrase id="fldcaption" value="SubArea"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csa_des"><phrase id="fldcaption" value="Descripcion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_subarea_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contacto_subcategoria"><phrase id="tblcaption" value="contacto subcategoria"/>
+<field id="csc_cca_cod"><phrase id="fldcaption" value="Categoria"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_nom"><phrase id="fldcaption" value="SubCategoria"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="csc_des"><phrase id="fldcaption" value="Descripcion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="contacto_subcategoria_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contactoarea_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contactopersona_contacto"><phrase id="tblcaption" value=""/>
+</table>
+<table id="contactopersona_contacto_clon"><phrase id="tblcaption" value=""/>
+</table>
+<table id="cronograma"><phrase id="tblcaption" value=""/>
+</table>
+<table id="departamento"><phrase id="tblcaption" value="departamento"/>
+<field id="dep_pai_cod"><phrase id="fldcaption" value="Pais"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_abr"><phrase id="fldcaption" value="Abreviatura"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_pob"><phrase id="fldcaption" value="Poblacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_hom"><phrase id="fldcaption" value="CantHombres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_muj"><phrase id="fldcaption" value="CantMujeres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="dep_viv"><phrase id="fldcaption" value="CantViviendas"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="documento"><phrase id="tblcaption" value=""/>
+</table>
+<table id="etapa_requisitos"><phrase id="tblcaption" value="etapa requisitos"/>
+<field id="etr_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="etr_pet_cod"><phrase id="fldcaption" value="Etapa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="etr_nom"><phrase id="fldcaption" value="Requisito"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="etr_obs"><phrase id="fldcaption" value="Observcion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="evento"><phrase id="tblcaption" value=""/>
+</table>
+<table id="evento_asistencia"><phrase id="tblcaption" value=""/>
+</table>
+<table id="evento_personal"><phrase id="tblcaption" value=""/>
+</table>
+<table id="evento_tipo"><phrase id="tblcaption" value="Tipo de Evento"/>
+<field id="evt_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="evt_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="financiamiento_tipo"><phrase id="tblcaption" value="Tipo de financiamiento"/>
+<field id="fti_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="fti_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="hito"><phrase id="tblcaption" value=""/>
+</table>
+<table id="hito_historial"><phrase id="tblcaption" value=""/>
+</table>
+<table id="iactividades"><phrase id="tblcaption" value=""/>
+</table>
+<table id="icomponentes"><phrase id="tblcaption" value=""/>
+</table>
+<table id="indicador"><phrase id="tblcaption" value="Indicador"/>
+<field id="ind_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ind_nom"><phrase id="fldcaption" value="Idcador"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ind_uni_cod"><phrase id="fldcaption" value="Unidad"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ind_acu"><phrase id="fldcaption" value="Es acumulable"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="informe"><phrase id="tblcaption" value=""/>
+</table>
+<table id="modulo"><phrase id="tblcaption" value=""/>
+</table>
+<table id="municipio"><phrase id="tblcaption" value="Municipio"/>
+<field id="mun_dep_cod"><phrase id="fldcaption" value="Departamento"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_prv_cod"><phrase id="fldcaption" value="Provincia"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_nom"><phrase id="fldcaption" value="Municipio"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_pob"><phrase id="fldcaption" value="Poblacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_hom"><phrase id="fldcaption" value="CantHombres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_muj"><phrase id="fldcaption" value="CantMujeres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="mun_viv"><phrase id="fldcaption" value="CantViviendas"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="nivel1"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel1_historial"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel1_hito"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel1_hito_historial"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel2"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel2_historial"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel2_hito"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel2_hito_historial"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel3"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel3_historial"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel3_hito"><phrase id="tblcaption" value=""/>
+</table>
+<table id="nivel3_hito_historial"><phrase id="tblcaption" value=""/>
+</table>
+<table id="pago"><phrase id="tblcaption" value=""/>
+</table>
+<table id="pais"><phrase id="tblcaption" value="Pais"/>
+<field id="pai_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pai_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pai_abr"><phrase id="fldcaption" value="Abreviatura"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="planificacion_aporte"><phrase id="tblcaption" value=""/>
+</table>
+<table id="planificacion_pago"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proceso_etapa"><phrase id="tblcaption" value="Etapa de Proceso"/>
+<field id="pet_cod"><phrase id="fldcaption" value="Coidigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_prt_cod"><phrase id="fldcaption" value="Tipo Proceso"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_nom"><phrase id="fldcaption" value="Etapa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_ndd"><phrase id="fldcaption" value="N. Dias"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_obs"><phrase id="fldcaption" value="Observacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pet_ord"><phrase id="fldcaption" value="Orden"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proceso_tipo"><phrase id="tblcaption" value="Tipo de Proceso"/>
+<field id="prt_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prt_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prt_obs"><phrase id="fldcaption" value="Observacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="programa"><phrase id="tblcaption" value="Programa"/>
+<field id="pgr_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pgr_nom"><phrase id="fldcaption" value="Programa"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="provincia"><phrase id="tblcaption" value="Provincia"/>
+<field id="prv_dep_cod"><phrase id="fldcaption" value="Departamento"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_pob"><phrase id="fldcaption" value="Poblacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_hom"><phrase id="fldcaption" value="CantHombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_muj"><phrase id="fldcaption" value="CantMujeres"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="prv_viv"><phrase id="fldcaption" value="CantViviendas"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_aporte"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_beneficiario"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_beneficio_tipo"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_beneficios_beneficiario"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_cadena"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_ciclo"><phrase id="tblcaption" value="Fase"/>
+<field id="pci_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pci_nom"><phrase id="fldcaption" value="Fase"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pci_obs"><phrase id="fldcaption" value="Observacion"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="proyecto_comunidad"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_demandante"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_etapa"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_financiador"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_indicador"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_proceso"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_requisito"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_responsables"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_responsables_hitos"><phrase id="tblcaption" value=""/>
+</table>
+<table id="proyecto_tipo"><phrase id="tblcaption" value="Tipo de Proyecto"/>
+<field id="pti_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pti_nom"><phrase id="fldcaption" value="Nmbre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="pti_cmp_cod"><phrase id="fldcaption" value="Componente"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="seg_grupos"><phrase id="tblcaption" value=""/>
+</table>
+<table id="seg_log"><phrase id="tblcaption" value=""/>
+</table>
+<table id="seg_objetos"><phrase id="tblcaption" value=""/>
+</table>
+<table id="seg_opciones"><phrase id="tblcaption" value=""/>
+</table>
+<table id="seg_privilegios_grupo"><phrase id="tblcaption" value=""/>
+</table>
+<table id="seg_privilegios_individuales"><phrase id="tblcaption" value=""/>
+</table>
+<table id="seg_tipos_objetos"><phrase id="tblcaption" value=""/>
+</table>
+<table id="seg_usuarios"><phrase id="tblcaption" value=""/>
+</table>
+<table id="seg_usuarios_grupos"><phrase id="tblcaption" value=""/>
+</table>
+<table id="subestado"><phrase id="tblcaption" value="Sub Estado"/>
+<field id="sub_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="sub_sta"><phrase id="fldcaption" value="Estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="sub_nom"><phrase id="fldcaption" value="Sub estado"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="tipo_financiador"><phrase id="tblcaption" value="tipo financiador"/>
+<field id="tipo_financiador"><phrase id="fldcaption" value="TipoFinaciador"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="controlable"><phrase id="fldcaption" value="Controlable"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="transaccion_contable"><phrase id="tblcaption" value=""/>
+</table>
+<table id="unidad"><phrase id="tblcaption" value="Unidad"/>
+<phrase id="tblpagecaption1" value=""/>
+<field id="uni_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uni_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="uni_abr"><phrase id="fldcaption" value="Abreviatura"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="vista_beneficario_proyecto01"><phrase id="tblcaption" value=""/>
+</table>
+<table id="vista_contacto"><phrase id="tblcaption" value=""/>
+</table>
+<table id="vista_municipio_programa"><phrase id="tblcaption" value=""/>
+</table>
+<table id="vista_proceso"><phrase id="tblcaption" value=""/>
+</table>
+<table id="vista_proy_financiamiento"><phrase id="tblcaption" value=""/>
+</table>
+<table id="vista_proyecto_small"><phrase id="tblcaption" value=""/>
+</table>
+<table id="listaactividad"><phrase id="tblcaption" value="listaactividad"/>
+<field id="lac_cod"><phrase id="fldcaption" value="C&amp;oacute;digo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="lac_nom"><phrase id="fldcaption" value="Actividad"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="lac_des"><phrase id="fldcaption" value="Descripci&amp;oacute;n"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="indicador_global"><phrase id="tblcaption" value="indicadorglobal"/>
+<phrase id="tblpagecaption1" value=""/>
+<field id="igl_cod"><phrase id="fldcaption" value="Codigo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_uni_cod"><phrase id="fldcaption" value="Unidad"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_nom"><phrase id="fldcaption" value="Nombre"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_des"><phrase id="fldcaption" value="Descripci&amp;oacute;n"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_def"><phrase id="fldcaption" value="Definici&amp;oacute;n"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_mca"><phrase id="fldcaption" value="Motodo de calculo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_mve"><phrase id="fldcaption" value="Metodo de verificaci&amp;oacute;n"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_fue"><phrase id="fldcaption" value="Fuente de verificaci&amp;oacute;n"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_tip"><phrase id="fldcaption" value="Tipo de indicador"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_cal"><phrase id="fldcaption" value="Calculo no acumulable"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="igl_ord"><phrase id="fldcaption" value="Orden"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="periodicidad"><phrase id="tblcaption" value="Periodicidad"/>
+<phrase id="tblpagecaption1" value=""/>
+<field id="ipe_cod"><phrase id="fldcaption" value="C&amp;oacute;digo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipe_nom"><phrase id="fldcaption" value="Periodo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ipe_dias"><phrase id="fldcaption" value="Nro. Dias"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+</table>
+<table id="indicadorcomponente"><phrase id="tblcaption" value="Indicadore Componente"/>
+<field id="ico_cod"><phrase id="fldcaption" value="C&amp;oacute;digo"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_igl_cod"><phrase id="fldcaption" value="Indicador"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+<field id="ico_cmp_cod"><phrase id="fldcaption" value="Componente"/>
+<phrase id="flderrmsg" value=""/>
+<phrase id="fldtitle" value=""/>
+<phrase id="fldalt" value=""/>
+</field>
+
+
+</table>
+
+</project>
+</ew-language>

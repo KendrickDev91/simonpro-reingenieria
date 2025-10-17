@@ -1,0 +1,3 @@
+<?php 
+			21:23:03 ; 05-06-2012 ; 200.87.35.194 ; save_beneficiario_proyecto_v2 ; unec ;[ ERROR:BENEFICIARIOS013 ] No se pudo guardar al beneficiario(Nivel 1)[][SELECT pb.pbe_cod FROM proyecto_beneficiario pb WHERE pb.pbe_ben_cod=1136 AND pb.pbe_pco_cod=1079]  ; DATOS[pbe_pro_cod=33::pco_cod=1079::es_zona=0::ben_doc=1898449 Tja::ben_nom=Cano::con_dep_cod=1136::ben_app=Romero::ben_sex=1::ben_bet_cod=1::ben_jfe=::pbe_pco_cod=1079::pbe_dem_cod=117::pbe_obs=::beh_pbe_cod=::pro_cod=33::fin_day_his=20::fin_month_his=10::fin_year_his=2011::beh_obs_ing=::acthito_154_65=::acthito_155_65=::acthito_154_66=::acthito_155_66=::ben_lat=-18.067898342060903::ben_lon=-66.16599160596001::ben_lat_utm=::ben_lon_utm=::ben_alt=1860::]
+		

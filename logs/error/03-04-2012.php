@@ -1,0 +1,3 @@
+<?php 
+			23:27:21 ; 03-04-2012 ; 190.104.24.35 ; save_hitos_editado ; umagoruro ;[ ERROR:PROYHITO004 ] Error al intentar modificar el HITO   ; DATOS[pro_cod=20::num_nivel=3::n3h_ni3_cod=790::n3h_hit_cod=66::n3h_res=0,75::n3h_obs=Se tiene el Plan de Mejoramiento Genetico consolidado, que esta siendo implementado, asi mismo se tienen socios estrategicos que fortalecen esta actividad (MDRyT, Universidad Tecnica de Oruro y PRODELECH)::]
+		

@@ -1,0 +1,3 @@
+<?php 
+			22:00:48 ; 16-04-2015 ; 192.168.2.80 ; save_aporte_proyecto ; mflorido ;[ ERROR:PROYECTO016 ] Error al intentar modificar el Aporte [You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '00,pap_obs="Aporte de la FDTA como contraparte para la accion",pap_fec="2015/12/' at line 1][UPDATE planificacion_aporte SET pap_cod=161,pap_pro_cod=126,pap_tip=0,pap_mon=468150,00,pap_obs="Aporte de la FDTA como contraparte para la accion",pap_fec="2015/12/31" WHERE pap_cod=161]  ; 
+		
